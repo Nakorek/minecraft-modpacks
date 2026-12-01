@@ -1553,6 +1553,11 @@ hash = "0dbda340647b52d2e499c15356e71e433dac17d53a64b46ffcc0f4ce384acc96"
 metafile = true
 
 [[files]]
+file = "mods/oritech-things.pw.toml"
+hash = "d910e2041a7a91814119f4e516b735a5d278d2bded3a06727bf054da233fcf46"
+metafile = true
+
+[[files]]
 file = "mods/oritech.pw.toml"
 hash = "1e095c1ef3d6f3a375df601a208657313d2c8a541d4d58944d808d292dddef81"
 metafile = true
