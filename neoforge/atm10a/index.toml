@@ -174,6 +174,11 @@ hash = "657a01a86bbf8617e4726c77df08f708e43a3db12db74b837eebd8eb1d93faae"
 metafile = true
 
 [[files]]
+file = "mods/archwood-colonies.pw.toml"
+hash = "cbfb903641b05595bfba3a5f488369bd3aa5fac28492a2e44175d35a92355f38"
+metafile = true
+
+[[files]]
 file = "mods/ars-additions.pw.toml"
 hash = "8cebdadc3a9e2c630d702e4b8e8147685a232eb9c24bf772fe4eb97caf4c932d"
 metafile = true
@@ -281,6 +286,11 @@ metafile = true
 [[files]]
 file = "mods/bibliocraft-legacy.pw.toml"
 hash = "fd5d616b652af4085160da4cd257dec2ca1552dc46cf71339784693ca990738f"
+metafile = true
+
+[[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "d0841d2587a14d1c78694d5333642eea6a36852e985c8ded769ec3593c6b2706"
 metafile = true
 
 [[files]]
@@ -910,6 +920,11 @@ metafile = true
 [[files]]
 file = "mods/get-it-together-drops.pw.toml"
 hash = "2b527d9cc1b1b919deae4a829f39c71b447a5012332809ade812971eae06bf7d"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "16292ec86be6d328b3726cd5ba415681c74d6fe1bd92f4e88413822210a4cc97"
 metafile = true
 
 [[files]]
@@ -2015,6 +2030,11 @@ metafile = true
 [[files]]
 file = "mods/tempad.pw.toml"
 hash = "1c7818890dda9f6d9eeba4642b83a6cbd5c7913acc2738b1c5ee092ee4aefe2e"
+metafile = true
+
+[[files]]
+file = "mods/terrablender-neoforge.pw.toml"
+hash = "7a07a4ecd88d1386a96e39522ca7e8ff5339a21eb8a765922aa1fac891354f28"
 metafile = true
 
 [[files]]

@@ -1,0 +1,12 @@
+name = "Biomes O' Plenty"
+filename = "BiomesOPlenty-neoforge-1.21.1-21.1.0.13.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7251/965/BiomesOPlenty-neoforge-1.21.1-21.1.0.13.jar"
+hash-format = "sha256"
+hash = "6af75f8f41fb50a80945237930516542f5d9b5005334afdc41b393f58f18932a"
+
+[update.curseforge]
+file-id = 7251965
+project-id = 220318

@@ -1,0 +1,12 @@
+name = "Archwood Colonies"
+filename = "archwoodcolonies.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8523/395/archwoodcolonies.jar"
+hash-format = "sha256"
+hash = "239ef09bab21c5b3c878e1b3feaf1ab3033005b6e59d2fe9e3da447ec74aa0f5"
+
+[update.curseforge]
+file-id = 8523395
+project-id = 1628280
