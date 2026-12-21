@@ -17,6 +17,28 @@ Stare światy Roshar i kTiliNakor zostały wycofane i usunięte z Crafty.
 Nowy Roshar to osobna instancja ATM10A bez migracji świata. Historia starej
 konfiguracji pozostaje w Git.
 
+## TiliNakor i Pandora
+
+Od 21 grudnia 2026 r. oba serwery używają paczki `fabric/TiliNakor` dla
+Minecraft Java **26.4.1**, Fabric Loader **0.20.1** i Javy 25. W Prism ustaw
+te same wersje gry i Loadera. Istniejąca komenda packwiz pobierze 44 mody
+klienta. Serwer używa 25 modów. Sodium 0.9.4 jest przypięte do Iris 1.12.5.
+Paczka `fabric/TiliNakor_test` pozostała na 26.3.
+
+### Wyłączony mod do ponownego sprawdzenia
+
+21 grudnia 2026 r. wyłączyliśmy w paczce produkcyjnej [Bundles Beyond
+1.7 dla Fabric 26.3](https://modrinth.com/mod/bundles-beyond/version/kpHXklEa)
+(`VhUy58Cq`, tylko klient). Na 26.4.1 mixin `AbstractContainerScreenMixin`
+nie znajduje pola `hoveredSlot` podczas ładowania ekwipunku.
+[Poprzednie metadane](https://github.com/Nakorek/minecraft-modpacks/blob/229a73554bd490fcc0393c719793bf2955e7f284/fabric/TiliNakor/mods/bundles-beyond.pw.toml)
+pozostają w historii Git.
+
+Po wydaniu [zgodnej wersji Fabric](https://modrinth.com/mod/bundles-beyond/versions)
+dodaj ją w kopii paczki przez `packwiz modrinth add bundles-beyond`.
+Przed przywróceniem sprawdź otwieranie ekwipunku, wybór i wyjmowanie
+przedmiotów z zawiniątka także po ponownym wejściu do gry.
+
 ## Poradniki do Rosharu
 
 - [Colony Report na Rosharze](docs/roshar/colony-report.md) opisuje crafting,

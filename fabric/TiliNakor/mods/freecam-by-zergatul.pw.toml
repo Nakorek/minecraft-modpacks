@@ -1,13 +1,13 @@
 name = "FreeCam by Zergatul"
-filename = "zergatul.freecam-2.3.6-mc-26.3.jar"
+filename = "zergatul.freecam-2.3.8-mc-26.4.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "1d33719b153801d7dae901fd0697294bf61b12f4"
+hash = "36099e6822a2c8add35cf8415ab68efef7bce0f9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8946224
+file-id = 10186095
 project-id = 618947

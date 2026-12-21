@@ -1,13 +1,13 @@
 name = "Flower Map"
-filename = "flowermap-fabric-26.3-2.0.11.jar"
+filename = "flowermap-fabric-26.4-2.0.12.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/YP7JHlCA/versions/ECodYg1I/flowermap-fabric-26.3-2.0.11.jar"
+url = "https://cdn.modrinth.com/data/YP7JHlCA/versions/CQiM7w0F/flowermap-fabric-26.4-2.0.12.jar"
 hash-format = "sha512"
-hash = "ba83fadab6f9c553898f747606bd3851a849eab48f1e7dd4af1f7faaf346cbdb47e35eac563f412523e3d24131b9b638b5cdee37ca4c0bf795b998d7a8834af4"
+hash = "96723fc16410a310f57d1fc3cb3ecd47ca25f83b16dec00110fa1d000a617ff095ff5e16d7dac3f1877e4736ffe5807af6d99c5ce6a14975c46b5ece438c03e2"
 
 [update]
 [update.modrinth]
 mod-id = "YP7JHlCA"
-version = "ECodYg1I"
+version = "CQiM7w0F"

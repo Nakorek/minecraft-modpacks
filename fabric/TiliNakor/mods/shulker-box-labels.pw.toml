@@ -1,13 +1,13 @@
 name = "Shulker Box Labels"
-filename = "shulker-box-labels-3.5.0+26.3-fabric.jar"
+filename = "shulker-box-labels-3.5.1+26.4-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/a4byiEVJ/versions/c7Kdq3k9/shulker-box-labels-3.5.0%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/a4byiEVJ/versions/Eusl9lev/shulker-box-labels-3.5.1%2B26.4-fabric.jar"
 hash-format = "sha512"
-hash = "c3acd63e8e558b2728e2ac81c5cfa63eb8bbb6b28cc87fa61974968be4483e95b62e73029fa5731142bbbf7b1003dc3d344c0cbe2f9c6462af38447351031150"
+hash = "e39ea8ddbadda2f2bb47bfb5e9a295511ec37f6be6abe5abae9761576b68ce82549d6c28ff43c3ab709e1153b0f8cf4c15f9a97e5f9be2f6df8aabeddc231533"
 
 [update]
 [update.modrinth]
 mod-id = "a4byiEVJ"
-version = "c7Kdq3k9"
+version = "Eusl9lev"

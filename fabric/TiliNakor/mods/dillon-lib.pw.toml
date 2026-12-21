@@ -1,13 +1,13 @@
 name = "DillonLib"
-filename = "dillonlib-1.2.3_fabric-mc26.3.jar"
+filename = "dillonlib-1.3.2_fabric-mc26.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bClkejk5/versions/glzSPoSl/dillonlib-1.2.3_fabric-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/bClkejk5/versions/3IAcGOk4/dillonlib-1.3.2_fabric-mc26.4.1.jar"
 hash-format = "sha512"
-hash = "47eaea29d82f69a5f42a946920294ee9b0e9b4b29c2a067fd357544110cc682f5a61d91943b43fa4bdb3a1c8f784f266ad9b9fb2fc89da7d2fa64911205b6ded"
+hash = "5af88d83a49bfa2decce1649750c283f06f0dd40cad6f008675876443d4d93ad0173de278dc0bb51ed8384044c975010d7caf893876f7c16d5ccc1309ea43f16"
 
 [update]
 [update.modrinth]
 mod-id = "bClkejk5"
-version = "glzSPoSl"
+version = "3IAcGOk4"

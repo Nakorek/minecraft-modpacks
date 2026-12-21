@@ -1,13 +1,13 @@
 name = "Survival Fly"
-filename = "survivalfly-1.3.7_fabric-mc26.3.jar"
+filename = "survivalfly-1.4.2_fabric-mc26.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f9eee574649bdea71d8a89b2e9957375f2eef823"
+hash = "ac553af59f86ce8ea458dfd3774727d5f6f5f436"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8959876
+file-id = 10222770
 project-id = 1279479
