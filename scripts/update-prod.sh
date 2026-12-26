@@ -70,7 +70,7 @@ WYMAGANIA:
 
 PRZED PRODUKCJĄ:
     - Uruchom ./scripts/update-test.sh --apply (test paczki)
-    - Zaktualizuj serwer testowy: ./scripts/update-server.sh test
+    - Uruchom paczkę testową na osobnym lokalnym serwerze Fabric.
     - Sprawdź w grze że wszystko działa
     - DOPIERO POTEM uruchom ten skrypt
 EOF
@@ -90,7 +90,7 @@ echo ""
 if ! confirm "Czy test na paczce TiliNakor_test przeszedł pomyślnie (klient + serwer testowy)?" "N"; then
     log_warn "Przerwane. Najpierw uruchom:"
     log_warn "  1. ./scripts/update-test.sh --apply"
-    log_warn "  2. ./scripts/update-server.sh test"
+    log_warn "  2. Uruchom lokalny serwer testowy Fabric."
     log_warn "  3. Sprawdź w grze"
     log_warn "  4. Wróć do tego skryptu"
     exit 0

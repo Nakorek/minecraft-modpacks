@@ -67,7 +67,7 @@ PACZKI:
 WYMAGANIA:
     - Wcześniej wykonaj: ./scripts/add-mod-test.sh <slug>
     - Sprawdź mod w grze na kliencie testowym
-    - Zaktualizuj serwer testowy jeśli mod jest 'both'/'server'
+    - Mody 'both' i 'server' sprawdź na osobnym lokalnym serwerze Fabric.
     - Dopiero wtedy uruchom ten skrypt
 
 NIE OBSŁUGUJE:
@@ -145,7 +145,7 @@ if ! confirm "Czy mod został przetestowany na paczce TiliNakor_test (klient + s
     log_warn "Przerwane. Najpierw uruchom:"
     log_warn "  1. ./scripts/add-mod-test.sh <slug>"
     log_warn "  2. Test w Prismie (klient testowy)"
-    log_warn "  3. ./scripts/update-server.sh test (jeśli mod jest 'both'/'server')"
+    log_warn "  3. Uruchom lokalny serwer Fabric dla modów 'both' i 'server'."
     log_warn "  4. Test w grze"
     log_warn "  5. Wróć do tego skryptu"
     exit 0

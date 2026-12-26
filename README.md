@@ -9,7 +9,7 @@ Klienci Prism pobierają listę modów z GitHuba przez `packwiz-installer-bootst
 | --- | --- | --- | --- |
 | TiliNakor | `fabric/TiliNakor` | `5071df24-5a62-48d9-b038-c910d088898f` | 25566 |
 | Pandora | `fabric/TiliNakor` | `7d468085-bc02-4e7b-b53a-54ad9f4b03e3` | 25565 |
-| TiliNakor test | `fabric/TiliNakor_test` | `fc17ba3e-b41b-4fd3-b012-52749bd58833` | 25568 |
+| QuestionMark | ATM10A 0.7.1 | `fc17ba3e-b41b-4fd3-b012-52749bd58833` | 25568 |
 | Scadrial | `neoforge/scadrial` | `17edf8a6-efd8-4a03-ba4e-592458e0b309` | 25569 |
 | Roshar | ATM10A 0.7.1 | `ffe9fc17-84bf-4077-941b-00d485b44682` | 25570 |
 
@@ -23,7 +23,10 @@ Od 21 grudnia 2026 r. oba serwery używają paczki `fabric/TiliNakor` dla
 Minecraft Java **26.4.1**, Fabric Loader **0.20.1** i Javy 25. W Prism ustaw
 te same wersje gry i Loadera. Istniejąca komenda packwiz pobierze 44 mody
 klienta. Serwer używa 25 modów. Sodium 0.9.4 jest przypięte do Iris 1.12.5.
-Paczka `fabric/TiliNakor_test` pozostała na 26.3.
+Paczka `fabric/TiliNakor_test` pozostała na 26.3
+do testów lokalnych. Wycofano jej serwer w Crafty oraz alias `test`.
+Przed aktualizacją korzystaj z bieżących skryptów z gałęzi `main`.
+Stare kopie skryptów mogą nadpisać mody QuestionMark.
 
 ### Wyłączony mod do ponownego sprawdzenia
 
@@ -38,6 +41,22 @@ Po wydaniu [zgodnej wersji Fabric](https://modrinth.com/mod/bundles-beyond/versi
 dodaj ją w kopii paczki przez `packwiz modrinth add bundles-beyond`.
 Przed przywróceniem sprawdź otwieranie ekwipunku, wybór i wyjmowanie
 przedmiotów z zawiniątka także po ponownym wejściu do gry.
+
+## QuestionMark
+
+Od 26 grudnia 2026 r. QuestionMark zajmuje w Crafty miejsce dawnej instancji
+testowej Fabric. Zachowuje jej port TCP `25568`. Świat pochodzi z gry LAN
+na Windowsie. W Prism użyj tej samej instancji [ATM10A](#atm10a) co na
+Rosharze i dodaj osobny wpis w liście serwerów.
+
+Serwer ma własny zapis w `world/`, własne ustawienia i listę dostępu.
+Działa w trybie przetrwania na poziomie pokojowym. Uruchamiaj go ręcznie
+w Crafty. Używa Javy 21, NeoForge 21.1.250 i opcji `-Xms4G -Xmx14G`.
+
+Przy aktualizacji ATM10A uwzględnij oba serwery. Dla każdej instancji
+osobno sprawdź mody, konfigurację paczki i skrypty KubeJS. Zachowaj
+odrębne katalogi światów, pliki `server.properties` i listy graczy.
+Skrypty wdrażające paczki Fabric oraz Scadrial nie obsługują ATM10A.
 
 ## Poradniki do Rosharu
 
@@ -327,7 +346,7 @@ Klienci pobiorą dodatki przy następnym uruchomieniu instancji w Prism.
 | `scripts/add-mod-test.sh` | Dodanie moda do paczki Fabric test |
 | `scripts/update-prod.sh` | Aktualizacja paczki TiliNakor dla TiliNakor i Pandory |
 | `scripts/add-mod-prod.sh` | Dodanie moda do paczki TiliNakor |
-| `scripts/update-server.sh` | Aktualizacja serwerów Fabric `test`, `tilinakor`, `pandora` |
+| `scripts/update-server.sh` | Aktualizacja serwerów Fabric `tilinakor`, `pandora` |
 | `scripts/update-server-neoforge.sh` | Aktualizacja Scadrial |
 
 Skrypty serwerowe wymagają zatrzymania danego serwera w Crafty. Do serwera na

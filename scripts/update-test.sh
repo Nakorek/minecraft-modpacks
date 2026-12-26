@@ -162,7 +162,7 @@ if [ "$MODE" = "apply" ]; then
     log_ok "Aktualizacja zakończona!"
     log_info "Następne kroki:"
     log_info "  1. Odpal w Prismie instancję TiliNakor_test_auto, sprawdź klienta"
-    log_info "  2. Jeśli mod jest 'both'/'server' – zaktualizuj serwer testowy mrpack-install"
+    log_info "  2. Mody 'both' i 'server' sprawdź na osobnym lokalnym serwerze Fabric."
     log_info "  3. Jeśli wszystko OK – odpal ./scripts/update-prod.sh"
     
     exit 0

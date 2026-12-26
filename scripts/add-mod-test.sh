@@ -67,8 +67,7 @@ CO ROBI:
 PO SUKCESIE:
     1. Odpal klienta testowego (TiliNakor_test_auto w Prismie)
     2. Sprawdź w grze że mod działa
-    3. Jeśli mod jest 'both' lub 'server' - zaktualizuj serwer testowy:
-       ./scripts/update-server.sh test
+    3. Mody 'both' i 'server' sprawdź na osobnym lokalnym serwerze Fabric.
     4. Jeśli wszystko OK - dodaj do produkcji:
        ./scripts/add-mod-prod.sh <slug>
 
@@ -238,9 +237,7 @@ log_info "   Sprawdź w grze że działa."
 log_info ""
 
 if [ "$MOD_SIDE" = "both" ] || [ "$MOD_SIDE" = "server" ]; then
-    log_info "2. Serwer testowy (mod jest '$MOD_SIDE'):"
-    log_info "   ./scripts/update-server.sh test"
-    log_info "   (najpierw Stop w Crafty)"
+    log_info "2. Uruchom paczkę testową na osobnym lokalnym serwerze Fabric."
     log_info ""
     log_info "3. Test w grze na serwerze"
     log_info ""

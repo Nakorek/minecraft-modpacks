@@ -24,21 +24,21 @@ readonly QNAP_DOCKER_BIN="/share/ZFS530_DATA/.qpkg/container-station/bin/docker"
 # MAPOWANIE ALIASÓW SERWERÓW
 # ============================================================================
 
+# Roshar i QuestionMark używają paczki serwerowej ATM10A poza tym mechanizmem.
 # Zwraca typ loadera dla podanego aliasu: fabric / neoforge
-# Użycie: loader=$(server_get_loader test)
+# Użycie: loader=$(server_get_loader tilinakor)
 server_get_loader() {
     case "$1" in
-        test|tilinakor|pandora) echo "fabric" ;;
+        tilinakor|pandora) echo "fabric" ;;
         scadrial)                echo "neoforge" ;;
         *)                                 echo "" ;;
     esac
 }
 
 # Zwraca UUID serwera dla podanego aliasu
-# Użycie: uuid=$(server_get_uuid test)
+# Użycie: uuid=$(server_get_uuid tilinakor)
 server_get_uuid() {
     case "$1" in
-        test)        echo "fc17ba3e-b41b-4fd3-b012-52749bd58833" ;;
         tilinakor)   echo "5071df24-5a62-48d9-b038-c910d088898f" ;;
         pandora)     echo "7d468085-bc02-4e7b-b53a-54ad9f4b03e3" ;;
         scadrial)    echo "17edf8a6-efd8-4a03-ba4e-592458e0b309" ;;
@@ -47,10 +47,9 @@ server_get_uuid() {
 }
 
 # Zwraca nazwę paczki/folderu dla serwera
-# Użycie: pack=$(server_get_pack test)
+# Użycie: pack=$(server_get_pack tilinakor)
 server_get_pack() {
     case "$1" in
-        test)        echo "TiliNakor_test" ;;
         tilinakor)   echo "TiliNakor" ;;
         pandora)     echo "TiliNakor" ;;  # ta sama paczka co TiliNakor
         scadrial)    echo "scadrial" ;;
@@ -59,10 +58,9 @@ server_get_pack() {
 }
 
 # Zwraca przyjazną nazwę serwera dla komunikatów
-# Użycie: name=$(server_get_name test)
+# Użycie: name=$(server_get_name tilinakor)
 server_get_name() {
     case "$1" in
-        test)        echo "TiliNakor test" ;;
         tilinakor)   echo "TiliNakor (produkcja)" ;;
         pandora)     echo "Pandora (zamrożony)" ;;
         scadrial)    echo "Scadrial (NeoForge)" ;;
@@ -72,13 +70,13 @@ server_get_name() {
 
 # Lista wszystkich dostępnych aliasów (do help)
 server_list_aliases() {
-    echo "test, tilinakor, pandora, scadrial"
+    echo "tilinakor, pandora, scadrial"
 }
 
 # Lista aliasów dla konkretnego loadera
 server_list_aliases_by_loader() {
     case "$1" in
-        fabric)   echo "test, tilinakor, pandora" ;;
+        fabric)   echo "tilinakor, pandora" ;;
         neoforge) echo "scadrial" ;;
         *)        echo "" ;;
     esac
@@ -152,7 +150,7 @@ qnap_scp_to() {
 # ============================================================================
 
 # Zwraca pełną ścieżkę do folderu serwera na QNAP (widok hosta)
-# Użycie: dir=$(server_remote_dir test)
+# Użycie: dir=$(server_remote_dir tilinakor)
 server_remote_dir() {
     local alias="$1"
     local uuid
@@ -166,7 +164,7 @@ server_remote_dir() {
 # Zwraca ścieżkę do folderu serwera widoczną z WNĘTRZA kontenera Crafty
 # (bind mount /share/Container/crafty/servers -> /crafty/servers).
 # Do użycia w komendach 'docker exec' - mrpack-install i inne widzą tę ścieżkę.
-# Użycie: dir=$(server_container_dir test)
+# Użycie: dir=$(server_container_dir tilinakor)
 server_container_dir() {
     local alias="$1"
     local uuid
@@ -179,45 +177,45 @@ server_container_dir() {
 
 # Sprawdza czy mrpack istnieje w folderze serwera na QNAP
 # Zwraca nazwę pliku mrpacka lub pusty string
-# Użycie: mrpack=$(server_check_mrpack test)
+# Użycie: mrpack=$(server_check_mrpack tilinakor)
 server_check_mrpack() {
     local alias="$1"
     local remote_dir
-    remote_dir=$(server_remote_dir "$alias")
+    remote_dir=$(server_remote_dir "$alias") || return 1
     qnap_exec "ls $remote_dir/*.mrpack 2>/dev/null | head -1"
 }
 
 # Wgrywa lokalny mrpack na QNAP do folderu serwera
-# Użycie: server_upload_mrpack test /local/path/to/file.mrpack
+# Użycie: server_upload_mrpack tilinakor /local/path/to/file.mrpack
 server_upload_mrpack() {
     local alias="$1"
     local local_mrpack="$2"
     local remote_dir
-    remote_dir=$(server_remote_dir "$alias")
+    remote_dir=$(server_remote_dir "$alias") || return 1
     
     qnap_scp_to "$local_mrpack" "$remote_dir/"
 }
 
 # Czyści folder mods na serwerze (rm mods/*.jar)
-# Użycie: server_clear_mods test
+# Użycie: server_clear_mods tilinakor
 server_clear_mods() {
     local alias="$1"
     local remote_dir
-    remote_dir=$(server_remote_dir "$alias")
+    remote_dir=$(server_remote_dir "$alias") || return 1
     
     qnap_exec "rm -f $remote_dir/mods/*.jar"
 }
 
 # Uruchamia mrpack-install w kontenerze docker dla serwera
-# Użycie: server_run_mrpack_install test <nazwa-paczki>
-# gdzie <nazwa-paczki> to np. "TiliNakor_test" (foldername paczki)
+# Użycie: server_run_mrpack_install tilinakor <nazwa-paczki>
+# gdzie <nazwa-paczki> to np. "TiliNakor" (foldername paczki)
 server_run_mrpack_install() {
     local alias="$1"
     local pack_name="$2"
     # Używamy ścieżek widocznych z WNĘTRZA kontenera (bind mount).
     # Host /share/Container/crafty/servers/<UUID> = kontener /crafty/servers/<UUID>
     local container_dir
-    container_dir=$(server_container_dir "$alias")
+    container_dir=$(server_container_dir "$alias") || return 1
     local mrpack_path="$container_dir/${pack_name}-1.0.0.mrpack"
     
     qnap_docker_exec "$QNAP_MRPACK_INSTALL" "$mrpack_path" --server-dir "$container_dir"
@@ -225,17 +223,17 @@ server_run_mrpack_install() {
 
 # Sprawdza stan plików fabric-server.jar na serwerze
 # Zwraca multi-line z ls -la
-# Użycie: server_check_fabric_jars test
+# Użycie: server_check_fabric_jars tilinakor
 server_check_fabric_jars() {
     local alias="$1"
     local remote_dir
-    remote_dir=$(server_remote_dir "$alias")
+    remote_dir=$(server_remote_dir "$alias") || return 1
     
     qnap_exec "ls -la $remote_dir/fabric-server*.jar 2>/dev/null"
 }
 
 # Zwraca rozmiar pliku w bajtach
-# Użycie: size=$(server_file_size test /path/to/file)
+# Użycie: size=$(server_file_size tilinakor /path/to/file)
 server_file_size() {
     local alias="$1"
     local file_path="$2"
@@ -243,11 +241,11 @@ server_file_size() {
 }
 
 # Usuwa pobrany duplikat fabric-server (gdy MC ta sama)
-# Użycie: server_remove_duplicate_fabric_jar test
+# Użycie: server_remove_duplicate_fabric_jar tilinakor
 server_remove_duplicate_fabric_jar() {
     local alias="$1"
     local remote_dir
-    remote_dir=$(server_remote_dir "$alias")
+    remote_dir=$(server_remote_dir "$alias") || return 1
     
     # Znajdź plik typu fabric-server-mc.X-loader.Y-launcher.Z.jar (nowo pobrany duplikat)
     qnap_exec "rm -f $remote_dir/fabric-server-mc.*-loader.*-launcher.*.jar"
@@ -256,12 +254,12 @@ server_remove_duplicate_fabric_jar() {
 # Podmienia fabric-server.jar na nowy (gdy MC/Loader się zmieniło)
 # Zmieni: fabric-server.jar -> fabric-server.jar.old_<opis>
 #         fabric-server-mc.X-loader.Y-launcher.Z.jar -> fabric-server.jar
-# Użycie: server_replace_fabric_jar test "26.1.2"
+# Użycie: server_replace_fabric_jar tilinakor "26.1.2"
 server_replace_fabric_jar() {
     local alias="$1"
     local old_label="$2"  # np. "26.1.2"
     local remote_dir
-    remote_dir=$(server_remote_dir "$alias")
+    remote_dir=$(server_remote_dir "$alias") || return 1
     
     # Bezpieczna procedura: każdy krok osobno, weryfikacja po drodze
     # UWAGA: nie używamy 'sudo chmod' - testujemy czy uprawnienia z mv wystarczą.

@@ -14,7 +14,6 @@
 #
 # Użycie:
 #   ./scripts/update-server.sh <alias>
-#   ./scripts/update-server.sh test
 #   ./scripts/update-server.sh tilinakor
 
 set -e  # zatrzymaj na pierwszym błędzie
@@ -36,7 +35,6 @@ UŻYCIE:
     ./scripts/update-server.sh <alias>
 
 DOSTĘPNE ALIASY FABRIC:
-    test         TiliNakor test (UUID fc17ba3e-...)
     tilinakor    TiliNakor produkcja (UUID 5071df24-...)
     pandora      Pandora (UUID 7d468085-...)
 
@@ -45,7 +43,6 @@ NEOFORGE:
     ./scripts/update-server-neoforge.sh <alias>
 
 PRZYKŁADY:
-    ./scripts/update-server.sh test
     ./scripts/update-server.sh tilinakor
 
 CO ROBI:
@@ -66,6 +63,10 @@ EOF
 fi
 
 ALIAS="$1"
+if [ "$ALIAS" = "test" ]; then
+    log_error "Wycofano serwer testowy Fabric. Jego miejsce zajmuje QuestionMark (ATM10A)."
+    exit 1
+fi
 
 # ============================================================================
 # WALIDACJA ŚRODOWISKA
@@ -263,10 +264,3 @@ log_info "Następne kroki:"
 log_info "  1. W Crafty Controller -> Start serwera '$SERVER_NAME'"
 log_info "  2. Sprawdź log startu (czy wszystkie mody się załadowały)"
 log_info "  3. Połącz się klientem i przetestuj w grze"
-
-if [ "$ALIAS" = "test" ]; then
-    log_info ""
-    log_info "Po teście testowego, możesz aktualizować produkcję:"
-    log_info "  ./scripts/update-server.sh tilinakor"
-    log_info "  ./scripts/update-server.sh pandora"
-fi
