@@ -15,7 +15,8 @@ Klienci Prism pobierają listę modów z GitHuba przez `packwiz-installer-bootst
 
 Stare światy Roshar i kTiliNakor zostały wycofane i usunięte z Crafty.
 Nowy Roshar to osobna instancja ATM10A bez migracji świata. Historia starej
-konfiguracji pozostaje w Git.
+konfiguracji pozostaje w Git. [Wspólna aktualizacja Rosharu i QuestionMark](#aktualizacje-atm10a)
+obejmuje mody oraz własne skrypty KubeJS.
 
 ## TiliNakor i Pandora
 
@@ -54,10 +55,8 @@ Serwer ma własny zapis w `world/`, własne ustawienia i listę dostępu.
 Działa w trybie przetrwania na poziomie pokojowym. Uruchamiaj go ręcznie
 w Crafty. Używa Javy 21, NeoForge 21.1.250 i opcji `-Xms4G -Xmx14G`.
 
-Przy aktualizacji ATM10A uwzględnij oba serwery. Dla każdej instancji
-osobno sprawdź mody, konfigurację paczki i skrypty KubeJS. Zachowaj
-odrębne katalogi światów, pliki `server.properties` i listy graczy.
-Skrypty wdrażające paczki Fabric oraz Scadrial nie obsługują ATM10A.
+[Aktualizuj Roshar i QuestionMark razem](#aktualizacje-atm10a)
+przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skrypty.
 
 ## Poradniki do Rosharu
 
@@ -76,7 +75,9 @@ Skrypty wdrażające paczki Fabric oraz Scadrial nie obsługują ATM10A.
 Wersje modów z paczki są przypięte do wydania 0.7.1.
 Dodatkowo dodaliśmy Freecam 1.3.0, Gamma Tweaks 1.0.0 oraz Bobby ReNeoForged 5.2.4-0.4 tylko dla klientów.
 Nowy serwer Roshar ma seed `-919282885`, ustawiony przed pierwszym startem.
-Adres serwera w sieci lokalnej: `roshar.lan:25570`.
+Adresy w sieci lokalnej to `roshar.lan:25570` i `questionmark.lan:25568`.
+Serwer Roshar korzysta z oficjalnej paczki serwerowej ATM10A 0.7.1, Javy 21
+i katalogu `/share/Container/crafty/servers/ffe9fc17-84bf-4077-941b-00d485b44682`.
 
 Paczka w tym repo śledzi **mody, pakiety zasobów i własne skrypty
 integracyjne KubeJS**. Oficjalne konfiguracje, zadania, skrypty KubeJS i inne pliki
@@ -114,19 +115,32 @@ TiliNakor i Pandora dzielą paczkę `/fabric/TiliNakor/pack.toml`.
 
 ### Aktualizacje ATM10A
 
-Najpierw testuj nową wersję oficjalnej paczki osobno. Po zatwierdzeniu wersji
-ponownie importuj jej ZIP przez packwiz do pustego katalogu roboczego, porównaj
-metadane modów z `neoforge/atm10a`, skopiuj nowe metadane, uruchom `packwiz
-refresh`, a następnie przetestuj klienta. Po `git push` gracze dostaną nową
-listę przy uruchomieniu Prisma. Zaktualizuj również oficjalne pliki serwera do
-tej samej wersji i konfiguracje klientów z oficjalnego ZIP-a.
+**Roshar i QuestionMark aktualizujemy razem.** Używają tej samej paczki
+`neoforge/atm10a`, ale zachowują własne światy, porty, poziomy trudności,
+listy graczy, operatorów i konfiguracje. W Prism wystarczy jeden profil gry.
 
-Roshar jest **nową instancją Crafty** z oficjalnego pakietu serwerowego ATM10A
-0.7.1, NeoForge `21.1.250` i Java 21. Korzysta z portu `25570` oraz katalogu
-`/share/Container/crafty/servers/ffe9fc17-84bf-4077-941b-00d485b44682`.
-Seed wpisano w `server.properties` przed pierwszym wygenerowaniem świata.
-Aktualizacje serwera wymagają oficjalnego pakietu serwerowego w tej samej
-wersji co klient; `update-server-neoforge.sh` nadal obsługuje tylko Scadrial.
+1. Zmień mody lub własne skrypty KubeJS w paczce, wykonaj `packwiz refresh`
+   i przetestuj zmianę. Z katalogu repozytorium sprawdź oba serwery poleceniem
+   `./scripts/update-atm10a.sh --check`. Możesz to zrobić podczas gry.
+2. Zatrzymaj oba serwery w Crafty i opublikuj zmiany na `main`.
+   Klienci pobiorą je przy starcie Prisma.
+3. Na Macu uruchom **jedną komendę** dla obu serwerów.
+
+   ```bash
+   ./scripts/update-atm10a.sh --apply
+   ```
+
+4. Po udanej weryfikacji uruchom w Crafty tylko tę instancję, na której chcesz grać.
+
+Sam `git push` aktualizuje paczkę dla klientów. Wdrożenie na QNAP wymaga
+wywołania skryptu. Zobacz [źródła plików, zabezpieczenia i cofanie zmian](docs/atm10a.md)
+oraz [procedurę zmiany wydania ATM10A](docs/atm10a.md#zmiana-wydania-atm10a).
+
+### Dodatki wspólne dla Rosharu i QuestionMark
+
+Poniższe wpisy opisują historię paczki Rosharu. Zainstalowane dodatki i własne
+skrypty KubeJS działają też na QuestionMark. Polecenia dotyczące wybranej
+kolonii, np. wyłączenie najazdów w WisePeak, dotyczą tylko jej świata.
 
 ### MineColonies na Rosharze
 
@@ -349,9 +363,11 @@ Klienci pobiorą dodatki przy następnym uruchomieniu instancji w Prism.
 | `scripts/add-mod-prod.sh` | Dodanie moda do paczki TiliNakor |
 | `scripts/update-server.sh` | Aktualizacja serwerów Fabric `tilinakor`, `pandora` |
 | `scripts/update-server-neoforge.sh` | Aktualizacja Scadrial |
+| [`scripts/update-atm10a.sh`](scripts/update-atm10a.sh) | Wspólna aktualizacja Rosharu i QuestionMark |
 
-Skrypty serwerowe wymagają zatrzymania danego serwera w Crafty. Do serwera na
-QNAP łączą się przez alias SSH `qnap`. Ścieżka hosta
+Przed wdrożeniem zatrzymaj w Crafty wszystkie instancje objęte zmianą.
+Dla ATM10A są to zawsze Roshar i QuestionMark. Skrypty łączą się z QNAP
+przez alias SSH `qnap`. Ścieżka hosta
 `/share/Container/crafty/servers/<UUID>` odpowiada ścieżce kontenera
 `/crafty/servers/<UUID>`.
 

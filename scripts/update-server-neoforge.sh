@@ -24,6 +24,8 @@ UŻYCIE:
 DOSTĘPNE ALIASY (NeoForge):
     scadrial    Scadrial - Create SMP bez Terralith (UUID 17edf8a6-...)
 
+Roshar i QuestionMark mają wspólny skrypt ./scripts/update-atm10a.sh
+
 CO ROBI:
     1. Sprawdza warunki (SSH, mrpack, paczka)
     2. Pyta czy serwer został zatrzymany w Crafty
@@ -38,6 +40,12 @@ EOF
 fi
 
 ALIAS="$1"
+case "$ALIAS" in
+    roshar|questionmark|atm10a)
+        log_error "Roshar i QuestionMark aktualizujemy razem. Użyj ./scripts/update-atm10a.sh --check"
+        exit 1
+        ;;
+esac
 
 require_command ssh
 require_command scp
