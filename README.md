@@ -46,8 +46,9 @@ przedmiotów z zawiniątka także po ponownym wejściu do gry.
 
 Od 26 grudnia 2026 r. QuestionMark zajmuje w Crafty miejsce dawnej instancji
 testowej Fabric. Zachowuje jej port TCP `25568`. Świat pochodzi z gry LAN
-na Windowsie. W Prism użyj tej samej instancji [ATM10A](#atm10a) co na
-Rosharze i dodaj osobny wpis w liście serwerów.
+na Windowsie. W Prism uruchom tę samą instancję [ATM10A](#atm10a) co na
+Rosharze. W menu gry wieloosobowej dodaj osobny serwer o nazwie
+**QuestionMark** z adresem LAN `questionmark.lan:25568`.
 
 Serwer ma własny zapis w `world/`, własne ustawienia i listę dostępu.
 Działa w trybie przetrwania na poziomie pokojowym. Uruchamiaj go ręcznie
