@@ -56,6 +56,28 @@ białą listę i konfigurację.** Oficjalne skrypty spoza indeksu, pliki
 `server.properties`, katalogi `config/`, `defaultconfigs/` i dane graczy pozostają
 na miejscu. Skrypt nie uruchamia ani nie zatrzymuje instancji.
 
+## Zwoje budowniczych w Akashic Tome
+
+Na Rosharze i QuestionMarku możesz nosić w jednym **Akashic Tome** zwoje
+**Resource Scroll** z kilku chatek budowniczych. Każdy zwój zachowuje
+powiązanie ze swoją chatką.
+
+1. W stole do craftingu połącz **Akashic Tome** z jednym przypisanym zwojem.
+   Użyj otrzymanego tomu w kolejnym craftingu, aby dodać następny zwój.
+2. Kliknij tomem prawym przyciskiem w powietrze i wybierz potrzebny zwój.
+3. Kliknij lewym przyciskiem w powietrze, aby wrócić do postaci tomu i móc
+   wybrać inny zwój.
+
+Packwiz pobiera [konfigurację Akashic Tome](../neoforge/atm10a/config/akashictome-common.toml)
+przy starcie gry z Prisma. Na obu serwerach dopisano `minecolonies:resourcescroll`
+do listy `"Whitelisted Items"` w `config/akashictome-common.toml`, ponieważ
+serwer sprawdza tę listę przy craftingu.
+
+Jeśli przywrócisz kopię sprzed tej zmiany, dopisz ten sam wpis w pliku
+przywróconego serwera przed jego uruchomieniem. Zachowaj pozostałe wpisy
+oraz `"Allow all items to be added" = false`. Konfigurację serwera
+aktualizujemy osobno od wdrożenia modów i skryptów KubeJS.
+
 ## Skąd skrypt bierze pliki
 
 Na Macu potrzebne są Git, SSH z aliasem `qnap`, historia Git obejmująca commit

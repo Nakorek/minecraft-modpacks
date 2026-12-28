@@ -62,6 +62,8 @@ przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skryp
 
 - [Colony Report na Rosharze](docs/roshar/colony-report.md) opisuje crafting,
   postęp budów, wykres dostaw i filtrowanie po budynku.
+- [Zwoje budowniczych w Akashic Tome](docs/atm10a.md#zwoje-budowniczych-w-akashic-tome)
+  opisuje, jak nosić w jednym tomie kilka Resource Scrolli na Rosharze i QuestionMarku.
 - [MineColonies — menu bez mleka i minimalne zapasy](docs/roshar/minecolonies-menu-i-zapasy.md):
   dziewięć dań dla Wise Peak i gotowa rozpiska składników dla kuchni i piekarni.
 - [Unobtainium Arcanist — trzy zestawy nici](docs/roshar/vibranium-arcanist-nici.md):
@@ -79,11 +81,11 @@ Adresy w sieci lokalnej to `roshar.lan:25570` i `questionmark.lan:25568`.
 Serwer Roshar korzysta z oficjalnej paczki serwerowej ATM10A 0.7.1, Javy 21
 i katalogu `/share/Container/crafty/servers/ffe9fc17-84bf-4077-941b-00d485b44682`.
 
-Paczka w tym repo śledzi **mody, pakiety zasobów i własne skrypty
-integracyjne KubeJS**. Oficjalne konfiguracje, zadania, skrypty KubeJS i inne pliki
-paczki pochodzą z oficjalnego ZIP-a importowanego do Prisma. Zmiany tych plików
-przy kolejnych wydaniach ATM10A wymagają importu
-nowego oficjalnego ZIP-a; sam bootstrap aktualizuje pliki śledzone w packwiz.
+Paczka w tym repo śledzi **mody, pakiety zasobów, wybrane pliki konfiguracji
+i własne skrypty integracyjne KubeJS**. Oficjalne konfiguracje, zadania, skrypty
+KubeJS i inne pliki paczki pochodzą z oficjalnego ZIP-a importowanego do Prisma.
+Zmiany tych plików przy kolejnych wydaniach ATM10A wymagają importu nowego
+oficjalnego ZIP-a. Bootstrap aktualizuje pliki śledzone w Packwiz.
 Nie publikujemy kopii plików ATM Team w tym repo.
 
 ### Network Tool w Pattern Providerach
