@@ -63,6 +63,9 @@ przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skryp
 - [Occultism — przerób surowców w tierze 3 i 4](docs/atm10a/occultism-przerob-surowcow-t3-t4.md):
   kolejność obróbki rud, Raw i pyłów, uzysk obu tierów oraz porównanie z Fortune.
   Zestawienie dotyczy wspólnej paczki Rosharu i QuestionMarka.
+  [Dokładny opis pięciu tagów Pipez](docs/atm10a/occultism-przerob-surowcow-t3-t4.md#pięć-tagów-filtrów-pipez)
+  zawiera nazwy do skopiowania, kierunki przesyłu i ustawienia Fortune VI.
+  Tagi są przygotowane do wdrożenia; opis wskazuje ich aktualny status.
 - [Colony Report na Rosharze](docs/roshar/colony-report.md) opisuje crafting,
   postęp budów, wykres dostaw i filtrowanie po budynku.
 - [Zwoje budowniczych w Akashic Tome](docs/atm10a.md#zwoje-budowniczych-w-akashic-tome)

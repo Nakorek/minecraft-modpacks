@@ -28,6 +28,7 @@ nazwę potrzebnego moda lub urządzenia.
 - [Clumps z Mekanism](#clumps-z-mekanism)
 - [Gotowe sztabki i stopy](#gotowe-sztabki-i-stopy-jako-wejście-crushera)
 - [Przepływ przedmiotów](#jak-ustawić-przepływ-przedmiotów)
+- [Pięć tagów filtrów Pipez](#pięć-tagów-filtrów-pipez)
 
 ## Jak czytać zestawienie
 
@@ -37,11 +38,15 @@ nazwę potrzebnego moda lub urządzenia.
 - **Dust / Powdered…** oznacza pył. Różne mody mogą nadawać mu różne nazwy.
 - **Ingot** oznacza gotową sztabkę, a **Block of…** zwykle zawiera 9 sztabek.
 - Liczby w tabelach odnoszą się do **jednego przedmiotu wskazanego jako wejście**.
-- Porównania kopania zakładają **Fortune III** i średni uzysk z wielu bloków.
+- Główne tabele porównujące kopanie zakładają **Fortune III** i średni uzysk z wielu bloków.
   Wynik gwarantowany z przepisu ma zwykłą liczbę. Średnia losowego kopania
   jest oznaczona znakiem **≈**.
 - Wyższe Fortune może zmienić zwycięską metodę. Progi są w sekcji
   [Wyższe poziomy Fortune](#wyższe-poziomy-fortune).
+
+Gotowe tagi automatyzacji mają osobny profil: **diamentowy kilof z Fortune VI
+i Crushery T3**, z możliwością przełączenia na T4. Szczegóły są w sekcji
+[Pięć tagów filtrów Pipez](#pięć-tagów-filtrów-pipez).
 
 ## Szybki wybór linii
 
@@ -449,7 +454,7 @@ rozłożyć na sztabki, a następnie otrzymać łącznie 9 pyłów.
 | Vibranium | Smelter, 1 → 1 |
 | Zinc | Smelter, 1 → 1 |
 | Draconium — dodatkowy przepis paczki | Smelter, 1 → 1 |
-| Awakened Draconium — dodatkowy przepis paczki | Właściwy przepis w JEI |
+| Awakened Draconium — dodatkowy przepis paczki | Smelter, 1 → 1 |
 
 Przy Refined Obsidian powrót do sztabki prowadzi przez Osmium Compressor
 z Mekanism. Przy materiałach MI użyj odpowiedniej receptury MI. W tabeli
@@ -467,6 +472,146 @@ Furnace lub Blast Furnace Minecrafta przywracający tę samą grupę sztabek.
 5. Gotowe sztabki, kamienie szlachetne i gotowe proszki kieruj do magazynu.
 6. Wspólny bufor wejściowy wymaga filtrów według materiałów i etapów
    wskazanych w tabelach, żeby każdy duch dostawał właściwe wejście.
+
+## Pięć tagów filtrów Pipez
+
+**Status tagów: przygotowane i zweryfikowane lokalnie.** Ta sekcja opisuje
+planowany układ. Skrypt nie jest jeszcze częścią aktywnej paczki Packwiz
+ani nie został zainstalowany na Rosharze lub QuestionMarku.
+
+[Referencyjna kopia skryptu z pełną zawartością pięciu tagów](occultism-routing-tags.js).
+Do pola **Item/Tag** w Pipez wpisuj pełną nazwę z tabeli, razem z `#`.
+W kodzie można sprawdzić wszystkie materiały należące do poszczególnych grup.
+
+Przygotowany skrypt `kubejs/server_scripts/modpack/occultism_routing_tags.js` definiuje dwa
+tagi wyboru drogi przed Crusherami oraz trzy tagi ich produktów.
+Profil wejściowy jest dobrany dla **diamentowego kilofa z Fortune VI
+oraz Crusherów T3**. Trzy filtry produktów działają także z T4.
+
+| Cel rury | Wpis w polu Item/Tag | Przykłady |
+| --- | --- | --- |
+| Automat stawiający i kopiący rudę z Fortune VI | `#kubejs:occultism/fortune_inputs` | Copper Ore, Iron Ore, zwykłe Gold Ore, Lapis Ore |
+| Bezpośrednio do Crusherów, z pominięciem Fortune | `#kubejs:occultism/fortune_bypass` | Diamond Ore, Emerald Ore, Nether Quartz Ore, Nether Gold Ore, Raw Copper |
+| Słój ze Smelterem | `#kubejs:occultism/smelter_inputs` | Iron Dust, Copper Dust, Gold Dust, Netherite Scrap Dust, Draconium Dust |
+| Słój z Crystallizerem | `#kubejs:occultism/crystallizer_inputs` | Diamond Dust, Quartz Dust, Coal Dust, Lapis Dust, Dark Gem Crushed, Black Quartz Ore |
+| Beczka wynikowa podpięta do Storage Lectern | `#kubejs:occultism/storage_outputs` | Redstone, Sulfur Dust, Salt, Saltpeter Dust, Blaze Powder, Bone Meal |
+
+Do każdej gałęzi ustaw **Whitelist** oraz **Advanced Pipe Upgrade** lub wyższy.
+Przy wpisywaniu w Pipez zachowaj początkowy znak `#`.
+
+Po Crusherze najprostszy układ to trzy oddzielne linie Item Pipes wyciągające z trzech
+ścian beczki pod Crusherem. Każda linia prowadzi wyłącznie do swojego celu
+i ma jeden z powyższych filtrów. Oddziel te trzy sieci rur od siebie.
+Wspólna sieć wymaga dodatkowego wskazania celu każdego filtra przez
+Filter Destination Tool.
+
+Rury podają składniki do słojów. Wyniki Smeltera i Crystallizera odbieraj
+z beczek stojących bezpośrednio pod tymi słojami. Beczki końcowe przypnij
+Dominion Wand do Storage Lectern. Beczka wejściowa oraz bufory po Crusherach
+pozostają poza magazynem Lecterna, co pozwala ręcznie kontrolować wsad.
+
+### Co obejmują tagi
+
+- **Smelter:** 45 grup pyłów, obejmujących w sprawdzonej paczce 101 typów
+  przedmiotów. Każdy ma zgodny przepis przetopu na sztabkę lub Netherite Scrap.
+- **Crystallizer:** 18 grup pyłów klejnotów i podobnych materiałów oraz Black
+  Quartz Ore, obejmujących łącznie 39 typów przedmiotów. Wszystkie mają przepis
+  dostępny w tierze 3.
+- **Storage:** 60 grup lub pojedynczych produktów, obejmujących 84 typy
+  przedmiotów. To gotowe materiały oraz półprodukty wymagające obróbki
+  poza tą linią trzech duchów.
+
+Tag magazynowy zawiera również m.in. Titanium Dust, Tungsten Dust, Bauxite Dust,
+Monazite Dust, Dirty Dust oraz pyły stopów wymagające innych maszyn. Dzięki temu
+trafią do magazynu zamiast zatrzymać Smeltera lub Crystallizera. Pyły kamieni,
+obsydianu i lodu również trafiają do magazynu, żeby zachować je do przepisów.
+Echo Dust trafia do magazynu, ponieważ jego odtwarzanie wymaga Crystallizera T4.
+
+Pięć tagów tworzy rozłączne grupy. Wszystkie warianty wyników 200 aktywnych przepisów Crushera
+oraz dwóch dodatkowych przepisów Draconium z KubeJS mają dokładnie jeden cel.
+Nowe materiały dodane do paczki wymagają sprawdzenia i ewentualnego uzupełnienia
+list; wynik Crushera spoza trzech tagów produktowych pozostanie w buforze.
+
+Trzy filtry produktów służą do wyjścia Crushera. Do tej beczki trafiają pyły
+i inne wyniki kruszenia, a gotowe sztabki i kryształy z kolejnych duchów mają
+własne beczki. Black Quartz Ore jest w tagu Crystallizera i trafia do niego
+bezpośrednio, z pominięciem Fortune i Crushera.
+
+### Dwa filtry przed Fortune i Crusherami
+
+`#kubejs:occultism/fortune_inputs` obejmuje **136 odmian rud** wybranych
+dla diamentowego kilofa z Fortune VI i Crusherów T3.
+`#kubejs:occultism/fortune_bypass` obejmuje **403 typy wejściowe Crushera**:
+rudy z lepszym uzyskiem z całego bloku, bryłki Raw, bloki Raw, klejnoty
+i inne materiały, które mogą bezpośrednio trafić do kruszenia.
+
+| Przykład | Droga |
+| --- | --- |
+| Copper Ore, Iron Ore, zwykłe Gold Ore | Fortune → Raw → Crusher → Smelter |
+| Diamond Ore, Emerald Ore, Nether Quartz Ore | Cała ruda → Crusher → Crystallizer |
+| Lapis Ore z Minecraft i DeeperDarker | Fortune VI → Lapis Lazuli → Crusher → Crystallizer |
+| Dark Ore z EvilCraft | Fortune VI → Dark Gem do Crushera; Dark Gem Crushed bezpośrednio do Crystallizera |
+| Sulfur Ore z Railcraft i Saltpeter Ore | Fortune VI → gotowy pył do magazynu |
+| Nether Gold Ore, Depthrock Gold Ore i Depthrock Iron Ore | Cała ruda → Crusher → Smelter; pomija słabszy drop samorodków |
+| Allthemodium, Vibranium, Unobtainium, Azure Silver Ore oraz Iesnium Ore | Cała ruda → Crusher; diamentowy Breaker ma ograniczenia narzędzia |
+
+#### Połączenie z poprzednimi trzema filtrami
+
+Z beczki wejściowej wyprowadź dwie filtrowane gałęzie: do automatu Fortune
+i bezpośrednio do Crusherów. Dla Black Quartz Ore możesz dodać gałąź do
+Crystallizera z istniejącym tagiem `crystallizer_inputs`.
+
+**Wyjście Breakera skieruj do bufora rozdzielającego**, np. do tej samej
+beczki, która odbiera produkty Crusherów. W tym buforze użyj również filtra
+`fortune_bypass` prowadzącego do Crusherów: przepuści Raw i gotowe klejnoty
+z Fortune. Pozostałe trzy tagi skierują pyły do właściwego ducha lub magazynu.
+Każda gałąź potrzebuje oddzielnej sieci albo przypisanego celu filtra.
+
+Do bufora rozdzielającego wracają wyniki Fortune i Crusherów. Gotowe produkty
+Smeltera oraz Crystallizera pozostają w oddzielnych beczkach końcowych
+podpiętych do Storage Lectern.
+
+Przy Dark Ore powstają dwa różne rodzaje przedmiotów. **W Routerze z Breakerem
+umieść Vacuum Module przed Breaker Module**, z filtrem Whitelist na Dark Gem Crushed,
+żeby zebrać dodatkowy pył wypadający obok. Sam Breaker ma pojedynczy bufor
+i nie pomieści w nim równocześnie klejnotu oraz pyłu.
+
+#### Po przejściu na T4
+
+Przy Fortune VI Lapis daje średnio **23,5625 sztuki na rudę**, wobec 18
+z Crushera T3 i 27 z Crushera T4. Gdy oba Crushery będą T4, zmień w skrypcie
+`const crusherTier = 3` na `const crusherTier = 4` i przeładuj zasoby.
+Wtedy cztery odmiany Lapis Ore przejdą automatycznie do `fortune_bypass`.
+Nazwy filtrów w rurach pozostają te same.
+
+Dobór sprawdzono na 219 rzeczywistych odmianach rud i ich tabelach dropu.
+Ograniczenia narzędzia sprawdzono z tagiem `minecraft:incorrect_for_diamond_tool`;
+Iesnium wyłączono z automatu ze względu na wymagania specjalnego kilofa.
+Zmiana poziomu Fortune lub rodzaju kilofa wymaga ponownego sprawdzenia doboru.
+
+### Wgranie i aktywacja tagów
+
+Docelowa ścieżka w paczce to
+`neoforge/atm10a/kubejs/server_scripts/modpack/occultism_routing_tags.js`,
+a na serwerze i w instancji klienta:
+`kubejs/server_scripts/modpack/occultism_routing_tags.js`.
+
+Kopia w katalogu `docs/` jest materiałem referencyjnym. Packwiz jej nie pobiera,
+a serwer jej nie wykonuje. Wdrożenie wymaga dodania skryptu do aktywnej paczki,
+odświeżenia indeksu i wgrania go na oba serwery wspólnej paczki.
+
+Po wgraniu pliku na serwer tagi wczytuje **`/reload` lub uruchomienie świata**.
+Samo `/kubejs reload server_scripts` nie stosuje zmian w danych tagów.
+[Wczytywanie skryptów KubeJS](https://kubejs.com/wiki/folder-structure/server-scripts/).
+Tagi przedmiotów synchronizuje serwer; po aktywacji do korzystania z nich
+nie trzeba ponownie uruchamiać klienta. Standardowy instalator repozytorium
+wdraża plik przy zatrzymanych obu serwerach, więc przy tej metodzie tagi
+wczyta ich start.
+
+Przygotowany podział sprawdzono lokalnie: wykonanie w zainstalowanym Rhino,
+ponowne wczytanie obu profili T3/T4, rozłączność pięciu grup, 219 odmian rud,
+539 typów wejściowych i wyniki 202 przepisów Crushera. To sprawdzenie danych
+oraz skryptu; nie wykonywano jeszcze próby filtrów w GUI gry.
 
 ## Źródła i granice porównania
 
