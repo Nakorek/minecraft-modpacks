@@ -58,8 +58,11 @@ w Crafty. Używa Javy 21, NeoForge 21.1.250 i opcji `-Xms4G -Xmx14G`.
 [Aktualizuj Roshar i QuestionMark razem](#aktualizacje-atm10a)
 przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skrypty.
 
-## Poradniki do Rosharu
+## Poradniki do Rosharu i QuestionMark
 
+- [Occultism — przerób surowców w tierze 3 i 4](docs/atm10a/occultism-przerob-surowcow-t3-t4.md):
+  kolejność obróbki rud, Raw i pyłów, uzysk obu tierów oraz porównanie z Fortune.
+  Zestawienie dotyczy wspólnej paczki Rosharu i QuestionMarka.
 - [Colony Report na Rosharze](docs/roshar/colony-report.md) opisuje crafting,
   postęp budów, wykres dostaw i filtrowanie po budynku.
 - [Zwoje budowniczych w Akashic Tome](docs/atm10a.md#zwoje-budowniczych-w-akashic-tome)
