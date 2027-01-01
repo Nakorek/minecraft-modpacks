@@ -475,15 +475,17 @@ Furnace lub Blast Furnace Minecrafta przywracający tę samą grupę sztabek.
 
 ## Pięć tagów filtrów Pipez
 
-**Status tagów: przygotowane i zweryfikowane lokalnie.** Ta sekcja opisuje
-planowany układ. Skrypt nie jest jeszcze częścią aktywnej paczki Packwiz
-ani nie został zainstalowany na Rosharze lub QuestionMarku.
+**Wdrożenie 2027-01-01:** skrypt jest częścią wspólnej paczki Packwiz i został
+wgrany na oba serwery. Na **QuestionMarku tagi działają po `/reload`**;
+ich zawartość sprawdzono na działającym serwerze. **Roshar wczyta je przy
+następnym uruchomieniu** — podczas wdrożenia pozostał wyłączony.
+Prism pobierze skrypt przy następnym uruchomieniu instancji.
 
-[Referencyjna kopia skryptu z pełną zawartością pięciu tagów](occultism-routing-tags.js).
+[Aktywny skrypt z pełną zawartością pięciu tagów](../../neoforge/atm10a/kubejs/server_scripts/modpack/occultism_routing_tags.js).
 Do pola **Item/Tag** w Pipez wpisuj pełną nazwę z tabeli, razem z `#`.
 W kodzie można sprawdzić wszystkie materiały należące do poszczególnych grup.
 
-Przygotowany skrypt `kubejs/server_scripts/modpack/occultism_routing_tags.js` definiuje dwa
+Skrypt `kubejs/server_scripts/modpack/occultism_routing_tags.js` definiuje dwa
 tagi wyboru drogi przed Crusherami oraz trzy tagi ich produktów.
 Profil wejściowy jest dobrany dla **diamentowego kilofa z Fortune VI
 oraz Crusherów T3**. Trzy filtry produktów działają także z T4.
@@ -512,14 +514,20 @@ pozostają poza magazynem Lecterna, co pozwala ręcznie kontrolować wsad.
 
 ### Co obejmują tagi
 
-- **Smelter:** 45 grup pyłów, obejmujących w sprawdzonej paczce 101 typów
+- **Smelter:** 45 grup pyłów, obejmujących na działającym QuestionMarku 122 typy
   przedmiotów. Każdy ma zgodny przepis przetopu na sztabkę lub Netherite Scrap.
 - **Crystallizer:** 18 grup pyłów klejnotów i podobnych materiałów oraz Black
-  Quartz Ore, obejmujących łącznie 39 typów przedmiotów. Wszystkie mają przepis
+  Quartz Ore, obejmujących łącznie 52 typy przedmiotów. Wszystkie mają przepis
   dostępny w tierze 3.
-- **Storage:** 60 grup lub pojedynczych produktów, obejmujących 84 typy
+- **Storage:** 60 grup lub pojedynczych produktów, obejmujących 87 typów
   przedmiotów. To gotowe materiały oraz półprodukty wymagające obróbki
   poza tą linią trzech duchów.
+
+Liczebności odczytano komendą `kubejs list-tag minecraft:item <tag>` po
+przeładowaniu QuestionMarka. Wspólne tagi `c:` obejmują również dodatkowe
+warianty pyłów `neovitae:`, dlatego wynik jest większy niż w lokalnym odczycie
+samych danych z plików JAR (odpowiednio 101, 39 i 84). Filtry uwzględniają
+te warianty automatycznie; nie trzeba dopisywać ich osobno w rurach.
 
 Tag magazynowy zawiera również m.in. Titanium Dust, Tungsten Dust, Bauxite Dust,
 Monazite Dust, Dirty Dust oraz pyły stopów wymagające innych maszyn. Dzięki temu
@@ -591,14 +599,14 @@ Zmiana poziomu Fortune lub rodzaju kilofa wymaga ponownego sprawdzenia doboru.
 
 ### Wgranie i aktywacja tagów
 
-Docelowa ścieżka w paczce to
+Ścieżka w aktywnej paczce to
 `neoforge/atm10a/kubejs/server_scripts/modpack/occultism_routing_tags.js`,
 a na serwerze i w instancji klienta:
 `kubejs/server_scripts/modpack/occultism_routing_tags.js`.
 
-Kopia w katalogu `docs/` jest materiałem referencyjnym. Packwiz jej nie pobiera,
-a serwer jej nie wykonuje. Wdrożenie wymaga dodania skryptu do aktywnej paczki,
-odświeżenia indeksu i wgrania go na oba serwery wspólnej paczki.
+Skrypt jest objęty indeksem Packwiz, więc Prism pobiera go razem z paczką.
+[Kopia w katalogu `docs/`](occultism-routing-tags.js) jest identycznym materiałem
+referencyjnym; serwer wykonuje tylko plik w `kubejs/server_scripts/modpack/`.
 
 Po wgraniu pliku na serwer tagi wczytuje **`/reload` lub uruchomienie świata**.
 Samo `/kubejs reload server_scripts` nie stosuje zmian w danych tagów.
@@ -608,10 +616,13 @@ nie trzeba ponownie uruchamiać klienta. Standardowy instalator repozytorium
 wdraża plik przy zatrzymanych obu serwerach, więc przy tej metodzie tagi
 wczyta ich start.
 
-Przygotowany podział sprawdzono lokalnie: wykonanie w zainstalowanym Rhino,
+Podział sprawdzono lokalnie: wykonanie w zainstalowanym Rhino,
 ponowne wczytanie obu profili T3/T4, rozłączność pięciu grup, 219 odmian rud,
-539 typów wejściowych i wyniki 202 przepisów Crushera. To sprawdzenie danych
-oraz skryptu; nie wykonywano jeszcze próby filtrów w GUI gry.
+539 typów wejściowych i wyniki 202 przepisów Crushera. Po wdrożeniu QuestionMark
+potwierdził `Reloaded with no KubeJS errors!` i zakończenie przeładowania zasobów.
+Odczyt wszystkich pięciu tagów potwierdził odpowiednio **136, 403, 122, 52 i 87**
+typów przedmiotów oraz brak nakładania się grup. Nie wykonywano próby filtrów
+w GUI gry; Roshar pozostawiono do uruchomienia przez gracza.
 
 ## Źródła i granice porównania
 

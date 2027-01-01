@@ -65,7 +65,8 @@ przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skryp
   Zestawienie dotyczy wspólnej paczki Rosharu i QuestionMarka.
   [Dokładny opis pięciu tagów Pipez](docs/atm10a/occultism-przerob-surowcow-t3-t4.md#pięć-tagów-filtrów-pipez)
   zawiera nazwy do skopiowania, kierunki przesyłu i ustawienia Fortune VI.
-  Tagi są przygotowane do wdrożenia; opis wskazuje ich aktualny status.
+  Pięć tagów jest częścią paczki pobieranej przez Prism; instrukcja opisuje
+  filtry oraz aktywację na obu serwerach.
 - [Colony Report na Rosharze](docs/roshar/colony-report.md) opisuje crafting,
   postęp budów, wykres dostaw i filtrowanie po budynku.
 - [Zwoje budowniczych w Akashic Tome](docs/atm10a.md#zwoje-budowniczych-w-akashic-tome)
