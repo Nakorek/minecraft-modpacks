@@ -67,6 +67,9 @@ przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skryp
   zawiera nazwy do skopiowania, kierunki przesyłu i ustawienia Fortune VI.
   Pięć tagów jest częścią paczki pobieranej przez Prism; instrukcja opisuje
   filtry oraz aktywację na obu serwerach.
+- [Occultism — ochrona minerów przed zniszczeniem](docs/atm10a.md#ochrona-minerów-occultism-przed-zniszczeniem):
+  `minerOutputBeforeBreak = true` na obu serwerach i w konfiguracji dla Prisma.
+  Zużyty miner trafia do wyjścia Dimensional Mineshaft, skąd można odebrać go do naprawy.
 - [Colony Report na Rosharze](docs/roshar/colony-report.md) opisuje crafting,
   postęp budów, wykres dostaw i filtrowanie po budynku.
 - [Zwoje budowniczych w Akashic Tome](docs/atm10a.md#zwoje-budowniczych-w-akashic-tome)

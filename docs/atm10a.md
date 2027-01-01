@@ -78,6 +78,36 @@ przywróconego serwera przed jego uruchomieniem. Zachowaj pozostałe wpisy
 oraz `"Allow all items to be added" = false`. Konfigurację serwera
 aktualizujemy osobno od wdrożenia modów i skryptów KubeJS.
 
+## Ochrona minerów Occultism przed zniszczeniem
+
+Na Rosharze i QuestionMarku w `config/occultism-server.toml` ustawiono:
+
+```toml
+[items]
+minerOutputBeforeBreak = true
+```
+
+Dimensional Mineshaft przenosi minera do wyjścia przy **1 punkcie pozostałej
+trwałości**. Można go wtedy naprawić i ponownie włożyć do kopalni. Do tej ochrony
+nie jest potrzebny enchant Unusing; ustawienie dotyczy wszystkich tierów minerów.
+Nie zapewnia automatycznej naprawy. Trzeba pozostawić miejsce w odbiorze kopalni.
+
+[Konfiguracja we wspólnej paczce](../neoforge/atm10a/config/occultism-server.toml)
+jest objęta indeksem Packwiz i pobierana przez Prism przy następnym starcie
+instancji. W stosunku do poprzedniego pliku obu serwerów zmieniono tylko
+`minerOutputBeforeBreak` z `false` na `true`; pozostałe ustawienia zachowano.
+
+Pliki obu serwerów zmieniono przy zatrzymanych instancjach, po wykonaniu kopii
+konfiguracji. **Ustawienie obowiązuje po ponownym uruchomieniu serwera.**
+Kopalnie odczytują tę wartość podczas tworzenia swoich obiektów, więc samo
+`/reload` nie jest wystarczającą metodą aktualizacji już wczytanych maszyn.
+Serwer synchronizuje swoją konfigurację z połączonym klientem.
+
+Wspólny instalator modów i skryptów zachowuje katalog `config/`, więc kolejne
+aktualizacje go nie nadpisują. Po przywróceniu starszej kopii serwera lub ręcznej
+wymianie konfiguracji ustaw ponownie tę jedną wartość w istniejącej sekcji
+`[items]`, przy wyłączonym serwerze. Zachowaj jego pozostałe ustawienia.
+
 ## Skąd skrypt bierze pliki
 
 Na Macu potrzebne są Git, SSH z aliasem `qnap`, historia Git obejmująca commit
