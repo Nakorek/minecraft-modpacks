@@ -370,6 +370,9 @@ Amethyst Cluster do ostatniego przepisu zbierz Silk Touchem.
 | Netherite Scrap | 1 sztuka → 1 Netherite Scrap Dust | Smelter → 1 Netherite Scrap |
 | Echo Shard | Przepis Crushera dostępny od T4, 1 sztuka → 1 Echo Dust | Crystallizer T4 → 1 Echo Shard |
 
+Gotowe filtry `direct_storage` zachowują **Otherstone i Otherrock jako całe
+bloki w magazynie**, pomijając pokazane wyżej kruszenie 1 → 1 na bruk.
+
 Jeżeli masz **Burnt Otherstone** albo **Burnt Otherrock**, Crystallizer T3
 lub T4 odtworzy odpowiednio **Otherstone** albo **Otherrock** w stosunku
 1 → 1. Te spalone materiały mają osobne źródło opisane w JEI.
@@ -510,12 +513,16 @@ W polu **Item/Tag** używaj pełnej nazwy wraz z `#`.
 | `#kubejs:occultism/smelter_inputs` | Pyły, niektóre Raw i dwie całe rudy nadające się już do Smeltera. |
 | `#kubejs:occultism/crystallizer_inputs` | Pyły i pokruszone klejnoty nadające się już do Crystallizera. |
 | `#kubejs:occultism/storage_outputs` | Gotowe wyniki Crusherów oraz półprodukty do zachowania na inną obróbkę. |
-| **`#kubejs:occultism/direct_storage`** | **Nowy, szósty filtr:** gotowe zasoby przed Crusherem, np. lapis, węgiel, Redstone, Inferium Essence, Prosperity Shard i obsydian. |
+| **`#kubejs:occultism/direct_storage`** | **Nowy, szósty filtr:** gotowe zasoby przed Crusherem, np. lapis, węgiel, Redstone, Inferium Essence, Prosperity Shard, obsydian, Otherstone i Otherrock. |
 
 Tagi odpowiadają różnym etapom. `direct_storage` może pokrywać się z
 `fortune_bypass` i `storage_outputs`: gotowy materiał przechodzi przez
 pierwszy rozdzielacz, a następnie opuszcza linię przed Crusherem.
 Wyjścia z jednej beczki pozostają jednoznaczne przy ustawieniach poniżej.
+
+Otherstone i Otherrock przechodzą gałęzią `fortune_bypass` do beczki przed
+Crusherami, a stamtąd `direct_storage` kieruje je do magazynu. Ten sam tag
+pozostaje na Blacklist rury do Crusherów, żeby zachować całe bloki.
 
 ### Podłączenie do Twoich beczek
 
@@ -626,7 +633,7 @@ Po `/reload` QuestionMark zakończył wczytywanie komunikatem
 | `smelter_inputs` | 131 |
 | `crystallizer_inputs` | 52 |
 | `storage_outputs` | 89 |
-| `direct_storage` | 579 |
+| `direct_storage` | 581 |
 
 Liczebności obejmują warianty materiałów, w tym dynamiczne pyły NeoVitae.
 Nie sumuj ich jako sześciu rozłącznych zbiorów — tagi służą różnym etapom.

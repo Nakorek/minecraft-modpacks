@@ -636,6 +636,8 @@ ServerEvents.tags('item', event => {
       "neovitae:ingot_hellforged",
       "occultism:iesnium_ingot",
       "occultism:iesnium_nugget",
+      "occultism:otherrock",
+      "occultism:otherstone",
       "occultism:silver_ingot",
       "occultism:silver_nugget",
       "occultism:spirit_attuned_gem",
