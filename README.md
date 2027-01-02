@@ -68,7 +68,8 @@ przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skryp
   [Pełny audyt 294 identyfikatorów rud](docs/atm10a/occultism-routing-audit.md)
   podaje drogę i uzysk T3/T4. **Sześć tagów wgrano na oba serwery; na QuestionMarku
   działają po `/reload`, Roshar wczyta je przy starcie.** Prism pobiera skrypt przez Packwiz.
-  Dopisanie Black Quartz, Gravel, Clay i Gilded Blackstone do `direct_storage` jest już w plikach;
+  Black Quartz, Gravel, Clay, Gilded Blackstone, Glowstone i Magma Block są już
+  dopisane do `direct_storage` w plikach;
   na QuestionMarku oczekuje na osobno zlecony `/reload`.
 - [Occultism — ochrona minerów przed zniszczeniem](docs/atm10a.md#ochrona-minerów-occultism-przed-zniszczeniem):
   `minerOutputBeforeBreak = true` na obu serwerach i w konfiguracji dla Prisma.
