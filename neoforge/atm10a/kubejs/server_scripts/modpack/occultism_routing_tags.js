@@ -361,6 +361,7 @@ ServerEvents.tags('item', event => {
       "minecraft:end_stone",
       "minecraft:gold_ingot",
       "minecraft:gold_nugget",
+      "minecraft:gravel",
       "minecraft:ice",
       "minecraft:iron_ingot",
       "minecraft:iron_nugget",
