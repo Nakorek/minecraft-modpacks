@@ -1,0 +1,19 @@
+{
+  "status": "PENDING_ACTIVATION",
+  "added_item": "actuallyadditions:black_quartz",
+  "target_tag": "kubejs:occultism/direct_storage",
+  "script_sha256": "28c0393caa6af2f76997beef3885e59609d34a5bbac19f896f679709ffef954d",
+  "server_reload_executed": false,
+  "user_requested_delay": true,
+  "QuestionMark": {
+    "file_installed": true,
+    "activation": "Waiting for separate user instruction to reload",
+    "last_verified_member_count": 581,
+    "expected_member_count_after_activation": 582
+  },
+  "Roshar": {
+    "file_installed": true,
+    "activation": "Next server start",
+    "running_at_deployment": false
+  }
+}

@@ -154,6 +154,7 @@ ServerEvents.tags('item', event => {
       "occultism:othercobblerock"
     ],
     "kubejs:occultism/direct_storage": [
+      "actuallyadditions:black_quartz",
       "advanced_ae:quantum_alloy",
       "ae2:certus_quartz_crystal",
       "ae2:charged_certus_quartz_crystal",

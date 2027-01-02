@@ -494,6 +494,13 @@ ich pełna zawartość odpowiada profilowi Fortune VIII / T3, bez błędów Kube
 **Roshar pozostaje zatrzymany i wczyta poprawkę przy następnym starcie.**
 Skrypt jest objęty indeksem Packwiz; Prism pobierze go przy następnym uruchomieniu instancji.
 
+**Nowsza poprawka oczekuje na aktywację:** do `direct_storage` dopisano gotowy
+kryształ **Black Quartz (`actuallyadditions:black_quartz`)**. Plik wgrano na
+oba serwery i dodano do paczki dla Prisma. Zgodnie z poleceniem gracza
+**nie wykonano teraz `/reload` QuestionMarka**. Po późniejszym przeładowaniu
+tag będzie zawierał 582 typy przedmiotów; ostatni odczyt na działającym
+serwerze obejmował 581. [Status aktywacji](occultism-routing-pending-activation.json).
+
 Profil: diamentowy kilof **Fortune VIII, bez Silk Touch**, duchy **T3**.
 Fortune VIII na lampie minera zwiększa dopływ surowców; obróbkę pojedynczej
 rudy liczymy osobno, według kilofa w automacie Fortune.
@@ -513,7 +520,7 @@ W polu **Item/Tag** używaj pełnej nazwy wraz z `#`.
 | `#kubejs:occultism/smelter_inputs` | Pyły, niektóre Raw i dwie całe rudy nadające się już do Smeltera. |
 | `#kubejs:occultism/crystallizer_inputs` | Pyły i pokruszone klejnoty nadające się już do Crystallizera. |
 | `#kubejs:occultism/storage_outputs` | Gotowe wyniki Crusherów oraz półprodukty do zachowania na inną obróbkę. |
-| **`#kubejs:occultism/direct_storage`** | **Nowy, szósty filtr:** gotowe zasoby przed Crusherem, np. lapis, węgiel, Redstone, Inferium Essence, Prosperity Shard, obsydian, Otherstone i Otherrock. |
+| **`#kubejs:occultism/direct_storage`** | **Nowy, szósty filtr:** gotowe zasoby przed Crusherem, np. lapis, węgiel, Redstone, Inferium Essence, Prosperity Shard, obsydian, Otherstone, Otherrock i gotowy kryształ Black Quartz. |
 
 Tagi odpowiadają różnym etapom. `direct_storage` może pokrywać się z
 `fortune_bypass` i `storage_outputs`: gotowy materiał przechodzi przez
@@ -523,6 +530,10 @@ Wyjścia z jednej beczki pozostają jednoznaczne przy ustawieniach poniżej.
 Otherstone i Otherrock przechodzą gałęzią `fortune_bypass` do beczki przed
 Crusherami, a stamtąd `direct_storage` kieruje je do magazynu. Ten sam tag
 pozostaje na Blacklist rury do Crusherów, żeby zachować całe bloki.
+
+Gotowy kryształ Black Quartz również trafia tą drogą do magazynu po aktywacji
+oczekującej poprawki. **Black Quartz Ore pozostaje w linii Crusher → pył →
+Crystallizer**; zmiana nie obejmuje rudy ani pyłu.
 
 ### Podłączenie do Twoich beczek
 
@@ -624,9 +635,10 @@ Nie zmieniano inwentarzy, receptur, tabel łupów ani konfiguracji serwerów.
 Wdrożenie potwierdzono sumą SHA-256 identycznego skryptu na obu serwerach.
 Poprzednie pliki i manifest zapisano w historii `.atm10a-pair`.
 Po `/reload` QuestionMark zakończył wczytywanie komunikatem
-`Reloaded with no KubeJS errors!`. [Pełny wynik kontroli na serwerze](occultism-routing-live-validation.json).
+`Reloaded with no KubeJS errors!`. [Pełny wynik ostatniej kontroli na serwerze](occultism-routing-live-validation.json)
+dotyczy wersji z Otherstone/Otherrock, przed oczekującym dopisaniem kryształu Black Quartz.
 
-| Tag | Typy przedmiotów po przeładowaniu QuestionMarka |
+| Tag | Typy przedmiotów po ostatnim przeładowaniu QuestionMarka |
 | --- | ---: |
 | `fortune_inputs` | 227 |
 | `fortune_bypass` | 381 |

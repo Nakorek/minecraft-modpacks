@@ -34,7 +34,7 @@ hash = "2046707d568215cd122b0497c2364169d67320d5b8a42e1b578b3d26c3ff2abe"
 
 [[files]]
 file = "kubejs/server_scripts/modpack/occultism_routing_tags.js"
-hash = "99d107d62e0eb67ebc57548531ae6588f90b88c36b985f82745190a2bf1355e3"
+hash = "28c0393caa6af2f76997beef3885e59609d34a5bbac19f896f679709ffef954d"
 
 [[files]]
 file = "kubejs/server_scripts/modpack/storage_routing_tags.js"
