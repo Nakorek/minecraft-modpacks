@@ -1,0 +1,295 @@
+item,tagged_as_ore,diamond_allowed,t3_route,t3_expected,t4_route,t4_expected,fortune_drops,note
+actuallyadditions:black_quartz_ore,True,True,fortune_bypass,black_quartz: 6.0,fortune_bypass,black_quartz: 9.0,actuallyadditions:black_quartz: 23/5,occultism:crushing/black_quartz_dust_from_ore
+aether:ambrosium_ore,True,True,fortune_inputs,aether:ambrosium_shard: 4.6,fortune_inputs,aether:ambrosium_shard: 4.6,aether:ambrosium_shard: 23/5,Diamond Fortune VIII
+aether:gravitite_ore,True,True,preserve_ore,,preserve_ore,,aether:gravitite_ore: 1,No supported whole-ore route; tool restriction or ore drops itself. Keep the block for its own mod.
+aether:zanite_ore,True,True,fortune_inputs,aether:zanite_gemstone: 4.6,fortune_inputs,aether:zanite_gemstone: 4.6,aether:zanite_gemstone: 23/5,Diamond Fortune VIII
+allthemodium:allthemodium_ore,True,False,fortune_bypass,allthemodium: 4.0,fortune_bypass,allthemodium: 6.0,allthemodium:raw_allthemodium: 23/5,occultism:crushing/allthemodium_dust_from_ore
+allthemodium:allthemodium_slate_ore,True,False,fortune_bypass,allthemodium: 4.0,fortune_bypass,allthemodium: 6.0,allthemodium:raw_allthemodium: 23/5,occultism:crushing/allthemodium_dust_from_ore
+allthemodium:other_vibranium_ore,True,False,fortune_bypass,vibranium: 4.0,fortune_bypass,vibranium: 6.0,allthemodium:raw_vibranium: 23/5,occultism:crushing/vibranium_dust_from_ore
+allthemodium:unobtainium_ore,True,False,fortune_bypass,unobtainium: 4.0,fortune_bypass,unobtainium: 6.0,allthemodium:raw_unobtainium: 23/5,occultism:crushing/unobtainium_dust_from_ore
+allthemodium:vibranium_ore,True,False,fortune_bypass,vibranium: 4.0,fortune_bypass,vibranium: 6.0,allthemodium:raw_vibranium: 23/5,occultism:crushing/vibranium_dust_from_ore
+alltheores:aluminum_ore,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,alltheores:raw_aluminum: 23/5,Diamond Fortune VIII
+alltheores:cinnabar_ore,True,True,fortune_bypass,cinnabar: 6.0,fortune_bypass,cinnabar: 9.0,alltheores:cinnabar: 23/5,occultism:crushing/cinnabar_dust_from_ore
+alltheores:deepslate_aluminum_ore,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,alltheores:raw_aluminum: 23/5,Diamond Fortune VIII
+alltheores:deepslate_cinnabar_ore,True,True,fortune_bypass,cinnabar: 6.0,fortune_bypass,cinnabar: 9.0,alltheores:cinnabar: 23/5,occultism:crushing/cinnabar_dust_from_ore
+alltheores:deepslate_fluorite_ore,True,True,fortune_bypass,fluorite: 12.0,fortune_bypass,fluorite: 18.0,alltheores:fluorite: 23/5,occultism:crushing/fluorite_dust_from_ore
+alltheores:deepslate_iridium_ore,True,True,fortune_inputs,iridium: 18.4,fortune_inputs,iridium: 27.6,alltheores:raw_iridium: 23/5,Diamond Fortune VIII
+alltheores:deepslate_lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,alltheores:raw_lead: 23/5,Diamond Fortune VIII
+alltheores:deepslate_nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,alltheores:raw_nickel: 23/5,Diamond Fortune VIII
+alltheores:deepslate_osmium_ore,True,True,fortune_inputs,osmium: 18.4,fortune_inputs,osmium: 27.6,alltheores:raw_osmium: 23/5,Diamond Fortune VIII
+alltheores:deepslate_peridot_ore,True,True,fortune_bypass,peridot: 6.0,fortune_bypass,peridot: 9.0,alltheores:peridot: 23/5,occultism:crushing/peridot_dust_from_ore
+alltheores:deepslate_platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,alltheores:raw_platinum: 23/5,Diamond Fortune VIII
+alltheores:deepslate_ruby_ore,True,True,fortune_bypass,ruby: 6.0,fortune_bypass,ruby: 9.0,alltheores:ruby: 23/5,occultism:crushing/ruby_dust_from_ore
+alltheores:deepslate_salt_ore,True,True,fortune_inputs,salt: 4.6,fortune_bypass,salt: 6.0,alltheores:salt: 23/5,Diamond Fortune VIII
+alltheores:deepslate_sapphire_ore,True,True,fortune_bypass,sapphire: 6.0,fortune_bypass,sapphire: 9.0,alltheores:sapphire: 23/5,occultism:crushing/sapphire_dust_from_ore
+alltheores:deepslate_silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,alltheores:raw_silver: 23/5,Diamond Fortune VIII
+alltheores:deepslate_sulfur_ore,True,True,fortune_bypass,sulfur: 6.0,fortune_bypass,sulfur: 9.0,alltheores:sulfur: 23/5,occultism:crushing/sulfur_dust_from_ore
+alltheores:deepslate_tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,alltheores:raw_tin: 23/5,Diamond Fortune VIII
+alltheores:deepslate_uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,alltheores:raw_uranium: 23/5,Diamond Fortune VIII
+alltheores:deepslate_zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,alltheores:raw_zinc: 23/5,Diamond Fortune VIII
+alltheores:end_aluminum_ore,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,alltheores:raw_aluminum: 23/5,Diamond Fortune VIII
+alltheores:end_cinnabar_ore,True,True,fortune_bypass,cinnabar: 6.0,fortune_bypass,cinnabar: 9.0,alltheores:cinnabar: 23/5,occultism:crushing/cinnabar_dust_from_ore
+alltheores:end_fluorite_ore,True,True,fortune_bypass,fluorite: 12.0,fortune_bypass,fluorite: 18.0,alltheores:fluorite: 23/5,occultism:crushing/fluorite_dust_from_ore
+alltheores:end_iridium_ore,True,True,fortune_inputs,iridium: 18.4,fortune_inputs,iridium: 27.6,alltheores:raw_iridium: 23/5,Diamond Fortune VIII
+alltheores:end_lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,alltheores:raw_lead: 23/5,Diamond Fortune VIII
+alltheores:end_nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,alltheores:raw_nickel: 23/5,Diamond Fortune VIII
+alltheores:end_osmium_ore,True,True,fortune_inputs,osmium: 18.4,fortune_inputs,osmium: 27.6,alltheores:raw_osmium: 23/5,Diamond Fortune VIII
+alltheores:end_peridot_ore,True,True,fortune_bypass,peridot: 6.0,fortune_bypass,peridot: 9.0,alltheores:peridot: 23/5,occultism:crushing/peridot_dust_from_ore
+alltheores:end_platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,alltheores:raw_platinum: 23/5,Diamond Fortune VIII
+alltheores:end_ruby_ore,True,True,fortune_bypass,ruby: 6.0,fortune_bypass,ruby: 9.0,alltheores:ruby: 23/5,occultism:crushing/ruby_dust_from_ore
+alltheores:end_salt_ore,True,True,fortune_inputs,salt: 4.6,fortune_bypass,salt: 6.0,alltheores:salt: 23/5,Diamond Fortune VIII
+alltheores:end_sapphire_ore,True,True,fortune_bypass,sapphire: 6.0,fortune_bypass,sapphire: 9.0,alltheores:sapphire: 23/5,occultism:crushing/sapphire_dust_from_ore
+alltheores:end_silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,alltheores:raw_silver: 23/5,Diamond Fortune VIII
+alltheores:end_sulfur_ore,True,True,fortune_bypass,sulfur: 6.0,fortune_bypass,sulfur: 9.0,alltheores:sulfur: 23/5,occultism:crushing/sulfur_dust_from_ore
+alltheores:end_tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,alltheores:raw_tin: 23/5,Diamond Fortune VIII
+alltheores:end_uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,alltheores:raw_uranium: 23/5,Diamond Fortune VIII
+alltheores:end_zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,alltheores:raw_zinc: 23/5,Diamond Fortune VIII
+alltheores:fluorite_ore,True,True,fortune_bypass,fluorite: 12.0,fortune_bypass,fluorite: 18.0,alltheores:fluorite: 23/5,occultism:crushing/fluorite_dust_from_ore
+alltheores:iridium_ore,True,True,fortune_inputs,iridium: 18.4,fortune_inputs,iridium: 27.6,alltheores:raw_iridium: 23/5,Diamond Fortune VIII
+alltheores:lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,alltheores:raw_lead: 23/5,Diamond Fortune VIII
+alltheores:nether_aluminum_ore,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,alltheores:raw_aluminum: 23/5,Diamond Fortune VIII
+alltheores:nether_cinnabar_ore,True,True,fortune_bypass,cinnabar: 6.0,fortune_bypass,cinnabar: 9.0,alltheores:cinnabar: 23/5,occultism:crushing/cinnabar_dust_from_ore
+alltheores:nether_fluorite_ore,True,True,fortune_bypass,fluorite: 12.0,fortune_bypass,fluorite: 18.0,alltheores:fluorite: 23/5,occultism:crushing/fluorite_dust_from_ore
+alltheores:nether_iridium_ore,True,True,fortune_inputs,iridium: 18.4,fortune_inputs,iridium: 27.6,alltheores:raw_iridium: 23/5,Diamond Fortune VIII
+alltheores:nether_lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,alltheores:raw_lead: 23/5,Diamond Fortune VIII
+alltheores:nether_nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,alltheores:raw_nickel: 23/5,Diamond Fortune VIII
+alltheores:nether_osmium_ore,True,True,fortune_inputs,osmium: 18.4,fortune_inputs,osmium: 27.6,alltheores:raw_osmium: 23/5,Diamond Fortune VIII
+alltheores:nether_peridot_ore,True,True,fortune_bypass,peridot: 6.0,fortune_bypass,peridot: 9.0,alltheores:peridot: 23/5,occultism:crushing/peridot_dust_from_ore
+alltheores:nether_platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,alltheores:raw_platinum: 23/5,Diamond Fortune VIII
+alltheores:nether_ruby_ore,True,True,fortune_bypass,ruby: 6.0,fortune_bypass,ruby: 9.0,alltheores:ruby: 23/5,occultism:crushing/ruby_dust_from_ore
+alltheores:nether_salt_ore,True,True,fortune_inputs,salt: 4.6,fortune_bypass,salt: 6.0,alltheores:salt: 23/5,Diamond Fortune VIII
+alltheores:nether_sapphire_ore,True,True,fortune_bypass,sapphire: 6.0,fortune_bypass,sapphire: 9.0,alltheores:sapphire: 23/5,occultism:crushing/sapphire_dust_from_ore
+alltheores:nether_silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,alltheores:raw_silver: 23/5,Diamond Fortune VIII
+alltheores:nether_sulfur_ore,True,True,fortune_bypass,sulfur: 6.0,fortune_bypass,sulfur: 9.0,alltheores:sulfur: 23/5,occultism:crushing/sulfur_dust_from_ore
+alltheores:nether_tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,alltheores:raw_tin: 23/5,Diamond Fortune VIII
+alltheores:nether_uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,alltheores:raw_uranium: 23/5,Diamond Fortune VIII
+alltheores:nether_zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,alltheores:raw_zinc: 23/5,Diamond Fortune VIII
+alltheores:nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,alltheores:raw_nickel: 23/5,Diamond Fortune VIII
+alltheores:osmium_ore,True,True,fortune_inputs,osmium: 18.4,fortune_inputs,osmium: 27.6,alltheores:raw_osmium: 23/5,Diamond Fortune VIII
+alltheores:other_aluminum_ore,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,alltheores:raw_aluminum: 23/5,Diamond Fortune VIII
+alltheores:other_cinnabar_ore,True,True,fortune_bypass,cinnabar: 6.0,fortune_bypass,cinnabar: 9.0,alltheores:cinnabar: 23/5,occultism:crushing/cinnabar_dust_from_ore
+alltheores:other_fluorite_ore,True,True,fortune_bypass,fluorite: 12.0,fortune_bypass,fluorite: 18.0,alltheores:fluorite: 23/5,occultism:crushing/fluorite_dust_from_ore
+alltheores:other_iridium_ore,True,True,fortune_inputs,iridium: 18.4,fortune_inputs,iridium: 27.6,alltheores:raw_iridium: 23/5,Diamond Fortune VIII
+alltheores:other_lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,alltheores:raw_lead: 23/5,Diamond Fortune VIII
+alltheores:other_nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,alltheores:raw_nickel: 23/5,Diamond Fortune VIII
+alltheores:other_osmium_ore,True,True,fortune_inputs,osmium: 18.4,fortune_inputs,osmium: 27.6,alltheores:raw_osmium: 23/5,Diamond Fortune VIII
+alltheores:other_peridot_ore,True,True,fortune_bypass,peridot: 6.0,fortune_bypass,peridot: 9.0,alltheores:peridot: 23/5,occultism:crushing/peridot_dust_from_ore
+alltheores:other_platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,alltheores:raw_platinum: 23/5,Diamond Fortune VIII
+alltheores:other_ruby_ore,True,True,fortune_bypass,ruby: 6.0,fortune_bypass,ruby: 9.0,alltheores:ruby: 23/5,occultism:crushing/ruby_dust_from_ore
+alltheores:other_salt_ore,True,True,fortune_inputs,salt: 4.6,fortune_bypass,salt: 6.0,alltheores:salt: 23/5,Diamond Fortune VIII
+alltheores:other_sapphire_ore,True,True,fortune_bypass,sapphire: 6.0,fortune_bypass,sapphire: 9.0,alltheores:sapphire: 23/5,occultism:crushing/sapphire_dust_from_ore
+alltheores:other_silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,alltheores:raw_silver: 23/5,Diamond Fortune VIII
+alltheores:other_sulfur_ore,True,True,fortune_bypass,sulfur: 6.0,fortune_bypass,sulfur: 9.0,alltheores:sulfur: 23/5,occultism:crushing/sulfur_dust_from_ore
+alltheores:other_tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,alltheores:raw_tin: 23/5,Diamond Fortune VIII
+alltheores:other_uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,alltheores:raw_uranium: 23/5,Diamond Fortune VIII
+alltheores:other_zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,alltheores:raw_zinc: 23/5,Diamond Fortune VIII
+alltheores:peridot_ore,True,True,fortune_bypass,peridot: 6.0,fortune_bypass,peridot: 9.0,alltheores:peridot: 23/5,occultism:crushing/peridot_dust_from_ore
+alltheores:platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,alltheores:raw_platinum: 23/5,Diamond Fortune VIII
+alltheores:ruby_ore,True,True,fortune_bypass,ruby: 6.0,fortune_bypass,ruby: 9.0,alltheores:ruby: 23/5,occultism:crushing/ruby_dust_from_ore
+alltheores:salt_ore,True,True,fortune_inputs,salt: 4.6,fortune_bypass,salt: 6.0,alltheores:salt: 23/5,Diamond Fortune VIII
+alltheores:sapphire_ore,True,True,fortune_bypass,sapphire: 6.0,fortune_bypass,sapphire: 9.0,alltheores:sapphire: 23/5,occultism:crushing/sapphire_dust_from_ore
+alltheores:silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,alltheores:raw_silver: 23/5,Diamond Fortune VIII
+alltheores:sulfur_ore,True,True,fortune_bypass,sulfur: 6.0,fortune_bypass,sulfur: 9.0,alltheores:sulfur: 23/5,occultism:crushing/sulfur_dust_from_ore
+alltheores:tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,alltheores:raw_tin: 23/5,Diamond Fortune VIII
+alltheores:uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,alltheores:raw_uranium: 23/5,Diamond Fortune VIII
+alltheores:zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,alltheores:raw_zinc: 23/5,Diamond Fortune VIII
+bigreactors:anglesite_ore,True,True,fortune_inputs,bigreactors:anglesite_crystal: 4.6,fortune_inputs,bigreactors:anglesite_crystal: 4.6,bigreactors:anglesite_crystal: 23/5,Diamond Fortune VIII
+bigreactors:benitoite_ore,True,True,fortune_inputs,bigreactors:benitoite_crystal: 4.6,fortune_inputs,bigreactors:benitoite_crystal: 4.6,bigreactors:benitoite_crystal: 23/5,Diamond Fortune VIII
+bigreactors:deepslate_yellorite_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,bigreactors:raw_yellorium: 23/5,Diamond Fortune VIII
+bigreactors:yellorite_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,bigreactors:raw_yellorium: 23/5,Diamond Fortune VIII
+create:deepslate_zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,create:raw_zinc: 23/5,Diamond Fortune VIII
+create:zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,create:raw_zinc: 23/5,Diamond Fortune VIII
+createpropulsion:deepslate_platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,createpropulsion:raw_platinum: 23/5,Diamond Fortune VIII
+createpropulsion:platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,createpropulsion:raw_platinum: 23/5,Diamond Fortune VIII
+deeperdarker:gloomslate_coal_ore,True,True,fortune_inputs,minecraft:coal: 4.6,fortune_bypass,minecraft:coal: 6.0,minecraft:coal: 23/5,Diamond Fortune VIII
+deeperdarker:gloomslate_copper_ore,True,True,fortune_inputs,copper: 64.4,fortune_inputs,copper: 96.6,minecraft:raw_copper: 161/10,Diamond Fortune VIII
+deeperdarker:gloomslate_diamond_ore,True,True,fortune_bypass,diamond: 6.0,fortune_bypass,diamond: 9.0,minecraft:diamond: 23/5,occultism:crushing/diamond_dust_from_ore
+deeperdarker:gloomslate_emerald_ore,True,True,fortune_bypass,emerald: 6.0,fortune_bypass,emerald: 9.0,minecraft:emerald: 23/5,occultism:crushing/emerald_dust_from_ore
+deeperdarker:gloomslate_gold_ore,True,True,fortune_inputs,gold: 18.4,fortune_inputs,gold: 27.6,minecraft:raw_gold: 23/5,Diamond Fortune VIII
+deeperdarker:gloomslate_iron_ore,True,True,fortune_inputs,iron: 18.4,fortune_inputs,iron: 27.6,minecraft:raw_iron: 23/5,Diamond Fortune VIII
+deeperdarker:gloomslate_lapis_ore,True,True,fortune_inputs,lapis: 29.9,fortune_inputs,lapis: 29.9,minecraft:lapis_lazuli: 299/10,Diamond Fortune VIII
+deeperdarker:gloomslate_redstone_ore,True,True,fortune_inputs,redstone: 8.5,fortune_bypass,redstone: 12.0,minecraft:redstone: 17/2,Diamond Fortune VIII
+deeperdarker:sculk_stone_coal_ore,True,True,fortune_inputs,minecraft:coal: 4.6,fortune_bypass,minecraft:coal: 6.0,minecraft:coal: 23/5,Diamond Fortune VIII
+deeperdarker:sculk_stone_copper_ore,True,True,fortune_inputs,copper: 64.4,fortune_inputs,copper: 96.6,minecraft:raw_copper: 161/10,Diamond Fortune VIII
+deeperdarker:sculk_stone_diamond_ore,True,True,fortune_bypass,diamond: 6.0,fortune_bypass,diamond: 9.0,minecraft:diamond: 23/5,occultism:crushing/diamond_dust_from_ore
+deeperdarker:sculk_stone_emerald_ore,True,True,fortune_bypass,emerald: 6.0,fortune_bypass,emerald: 9.0,minecraft:emerald: 23/5,occultism:crushing/emerald_dust_from_ore
+deeperdarker:sculk_stone_gold_ore,True,True,fortune_inputs,gold: 18.4,fortune_inputs,gold: 27.6,minecraft:raw_gold: 23/5,Diamond Fortune VIII
+deeperdarker:sculk_stone_iron_ore,True,True,fortune_inputs,iron: 18.4,fortune_inputs,iron: 27.6,minecraft:raw_iron: 23/5,Diamond Fortune VIII
+deeperdarker:sculk_stone_lapis_ore,True,True,fortune_inputs,lapis: 29.9,fortune_inputs,lapis: 29.9,minecraft:lapis_lazuli: 299/10,Diamond Fortune VIII
+deeperdarker:sculk_stone_redstone_ore,True,True,fortune_inputs,redstone: 8.5,fortune_bypass,redstone: 12.0,minecraft:redstone: 17/2,Diamond Fortune VIII
+draconicevolution:deepslate_draconium_ore,True,True,fortune_inputs,draconium: 7.0,fortune_inputs,draconium: 7.0,draconicevolution:draconium_dust: 7,Diamond Fortune VIII
+draconicevolution:end_draconium_ore,True,True,fortune_inputs,draconium: 7.0,fortune_inputs,draconium: 7.0,draconicevolution:draconium_dust: 7,Diamond Fortune VIII
+draconicevolution:nether_draconium_ore,True,True,fortune_inputs,draconium: 7.0,fortune_inputs,draconium: 7.0,draconicevolution:draconium_dust: 7,Diamond Fortune VIII
+draconicevolution:overworld_draconium_ore,True,True,fortune_inputs,draconium: 7.0,fortune_inputs,draconium: 7.0,draconicevolution:draconium_dust: 7,Diamond Fortune VIII
+evilcraft:dark_ore,True,True,fortune_inputs,dark: 13.5,fortune_inputs,dark: 13.5,evilcraft:dark_gem: 17/2; evilcraft:dark_gem_crushed: 5,Diamond Fortune VIII
+evilcraft:dark_ore_deepslate,True,True,fortune_inputs,dark: 13.5,fortune_inputs,dark: 13.5,evilcraft:dark_gem: 17/2; evilcraft:dark_gem_crushed: 5,Diamond Fortune VIII
+excessive_utilities:deepslate_moon_stone_ore,False,True,preserve_ore,,preserve_ore,,,Night-only ore: keep for a separate time-controlled setup
+excessive_utilities:moon_stone_ore,False,True,preserve_ore,,preserve_ore,,,Night-only ore: keep for a separate time-controlled setup
+forbidden_arcanus:arcane_crystal_ore,True,True,fortune_bypass,arcane_crystal: 6.0,fortune_bypass,arcane_crystal: 9.0,forbidden_arcanus:arcane_crystal: 23/5,occultism:crushing/arcane_crystal_dust_from_ore
+forbidden_arcanus:deepslate_arcane_crystal_ore,True,True,fortune_bypass,arcane_crystal: 6.0,fortune_bypass,arcane_crystal: 9.0,forbidden_arcanus:arcane_crystal: 23/5,occultism:crushing/arcane_crystal_dust_from_ore
+forbidden_arcanus:runic_darkstone,True,True,fortune_inputs,forbidden_arcanus:rune: 4.6,fortune_inputs,forbidden_arcanus:rune: 4.6,forbidden_arcanus:rune: 23/5,Diamond Fortune VIII
+forbidden_arcanus:runic_deepslate,True,True,fortune_inputs,forbidden_arcanus:rune: 4.6,fortune_inputs,forbidden_arcanus:rune: 4.6,forbidden_arcanus:rune: 23/5,Diamond Fortune VIII
+forbidden_arcanus:runic_stone,True,True,fortune_inputs,forbidden_arcanus:rune: 4.6,fortune_inputs,forbidden_arcanus:rune: 4.6,forbidden_arcanus:rune: 23/5,Diamond Fortune VIII
+forbidden_arcanus:stella_arcanum,True,True,fortune_inputs,forbidden_arcanus:stellarite_piece: 1.0,fortune_inputs,forbidden_arcanus:stellarite_piece: 1.0,forbidden_arcanus:stellarite_piece: 1,Diamond Fortune VIII
+iceandfire:deepslate_silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,iceandfire:raw_silver: 23/5,Diamond Fortune VIII
+iceandfire:sapphire_ore,True,True,fortune_bypass,sapphire: 6.0,fortune_bypass,sapphire: 9.0,iceandfire:sapphire_gem: 23/5,occultism:crushing/sapphire_dust_from_ore
+iceandfire:silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,iceandfire:raw_silver: 23/5,Diamond Fortune VIII
+immersiveengineering:deepslate_ore_aluminum,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,immersiveengineering:raw_aluminum: 23/5,Diamond Fortune VIII
+immersiveengineering:deepslate_ore_lead,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,immersiveengineering:raw_lead: 23/5,Diamond Fortune VIII
+immersiveengineering:deepslate_ore_nickel,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,immersiveengineering:raw_nickel: 23/5,Diamond Fortune VIII
+immersiveengineering:deepslate_ore_silver,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,immersiveengineering:raw_silver: 23/5,Diamond Fortune VIII
+immersiveengineering:deepslate_ore_uranium,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,immersiveengineering:raw_uranium: 23/5,Diamond Fortune VIII
+immersiveengineering:ore_aluminum,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,immersiveengineering:raw_aluminum: 23/5,Diamond Fortune VIII
+immersiveengineering:ore_lead,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,immersiveengineering:raw_lead: 23/5,Diamond Fortune VIII
+immersiveengineering:ore_nickel,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,immersiveengineering:raw_nickel: 23/5,Diamond Fortune VIII
+immersiveengineering:ore_silver,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,immersiveengineering:raw_silver: 23/5,Diamond Fortune VIII
+immersiveengineering:ore_uranium,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,immersiveengineering:raw_uranium: 23/5,Diamond Fortune VIII
+justdirethings:raw_blazegold_ore,False,True,fortune_inputs,blazegold: 3.5,fortune_inputs,blazegold: 3.5,justdirethings:raw_blazegold: 7/2,Diamond Fortune VIII
+justdirethings:raw_celestigem_ore,False,True,fortune_inputs,justdirethings:celestigem: 3.5,fortune_inputs,justdirethings:celestigem: 3.5,justdirethings:celestigem: 7/2,Diamond Fortune VIII
+justdirethings:raw_coal_t1_ore,False,True,fortune_inputs,justdirethings:coal_t1: 3.5,fortune_inputs,justdirethings:coal_t1: 3.5,justdirethings:coal_t1: 7/2,Diamond Fortune VIII
+justdirethings:raw_coal_t2_ore,False,True,fortune_inputs,justdirethings:coal_t2: 3.5,fortune_inputs,justdirethings:coal_t2: 3.5,justdirethings:coal_t2: 7/2,Diamond Fortune VIII
+justdirethings:raw_coal_t3_ore,False,True,fortune_inputs,justdirethings:coal_t3: 3.5,fortune_inputs,justdirethings:coal_t3: 3.5,justdirethings:coal_t3: 7/2,Diamond Fortune VIII
+justdirethings:raw_coal_t4_ore,False,True,fortune_inputs,justdirethings:coal_t4: 3.5,fortune_inputs,justdirethings:coal_t4: 3.5,justdirethings:coal_t4: 7/2,Diamond Fortune VIII
+justdirethings:raw_eclipsealloy_ore,False,True,fortune_inputs,eclipsealloy: 3.5,fortune_inputs,eclipsealloy: 3.5,justdirethings:raw_eclipsealloy: 7/2,Diamond Fortune VIII
+justdirethings:raw_ferricore_ore,False,True,fortune_inputs,ferricore: 3.5,fortune_inputs,ferricore: 3.5,justdirethings:raw_ferricore: 7/2,Diamond Fortune VIII
+mekanism:deepslate_fluorite_ore,True,True,fortune_inputs,fluorite: 13.8,fortune_bypass,fluorite: 18.0,mekanism:fluorite_gem: 69/5,Diamond Fortune VIII
+mekanism:deepslate_lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,mekanism:raw_lead: 23/5,Diamond Fortune VIII
+mekanism:deepslate_osmium_ore,True,True,fortune_inputs,osmium: 18.4,fortune_inputs,osmium: 27.6,mekanism:raw_osmium: 23/5,Diamond Fortune VIII
+mekanism:deepslate_silver_ore,False,True,preserve_ore,,preserve_ore,,,No independent block loot table; preserve this registered compatibility ID
+mekanism:deepslate_tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,mekanism:raw_tin: 23/5,Diamond Fortune VIII
+mekanism:deepslate_uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,mekanism:raw_uranium: 23/5,Diamond Fortune VIII
+mekanism:fluorite_ore,True,True,fortune_inputs,fluorite: 13.8,fortune_bypass,fluorite: 18.0,mekanism:fluorite_gem: 69/5,Diamond Fortune VIII
+mekanism:lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,mekanism:raw_lead: 23/5,Diamond Fortune VIII
+mekanism:osmium_ore,True,True,fortune_inputs,osmium: 18.4,fortune_inputs,osmium: 27.6,mekanism:raw_osmium: 23/5,Diamond Fortune VIII
+mekanism:silver_ore,False,True,preserve_ore,,preserve_ore,,,No independent block loot table; preserve this registered compatibility ID
+mekanism:tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,mekanism:raw_tin: 23/5,Diamond Fortune VIII
+mekanism:uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,mekanism:raw_uranium: 23/5,Diamond Fortune VIII
+mekmm:deepslate_silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,mekmm:raw_silver: 23/5,Diamond Fortune VIII
+mekmm:silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,mekmm:raw_silver: 23/5,Diamond Fortune VIII
+minecraft:ancient_debris,True,True,fortune_bypass,minecraft:netherite_scrap: 4.0,fortune_bypass,minecraft:netherite_scrap: 6.0,minecraft:ancient_debris: 1,occultism:crushing/netherite_scrap_dust_from_ore
+minecraft:coal_ore,True,True,fortune_inputs,minecraft:coal: 4.6,fortune_bypass,minecraft:coal: 6.0,minecraft:coal: 23/5,Diamond Fortune VIII
+minecraft:copper_ore,True,True,fortune_inputs,copper: 64.4,fortune_inputs,copper: 96.6,minecraft:raw_copper: 161/10,Diamond Fortune VIII
+minecraft:deepslate_coal_ore,True,True,fortune_inputs,minecraft:coal: 4.6,fortune_bypass,minecraft:coal: 6.0,minecraft:coal: 23/5,Diamond Fortune VIII
+minecraft:deepslate_copper_ore,True,True,fortune_inputs,copper: 64.4,fortune_inputs,copper: 96.6,minecraft:raw_copper: 161/10,Diamond Fortune VIII
+minecraft:deepslate_diamond_ore,True,True,fortune_bypass,diamond: 6.0,fortune_bypass,diamond: 9.0,minecraft:diamond: 23/5,occultism:crushing/diamond_dust_from_ore
+minecraft:deepslate_emerald_ore,True,True,fortune_bypass,emerald: 6.0,fortune_bypass,emerald: 9.0,minecraft:emerald: 23/5,occultism:crushing/emerald_dust_from_ore
+minecraft:deepslate_gold_ore,True,True,fortune_inputs,gold: 18.4,fortune_inputs,gold: 27.6,minecraft:raw_gold: 23/5,Diamond Fortune VIII
+minecraft:deepslate_iron_ore,True,True,fortune_inputs,iron: 18.4,fortune_inputs,iron: 27.6,minecraft:raw_iron: 23/5,Diamond Fortune VIII
+minecraft:deepslate_lapis_ore,True,True,fortune_inputs,lapis: 29.9,fortune_inputs,lapis: 29.9,minecraft:lapis_lazuli: 299/10,Diamond Fortune VIII
+minecraft:deepslate_redstone_ore,True,True,fortune_inputs,redstone: 8.5,fortune_bypass,redstone: 12.0,minecraft:redstone: 17/2,Diamond Fortune VIII
+minecraft:diamond_ore,True,True,fortune_bypass,diamond: 6.0,fortune_bypass,diamond: 9.0,minecraft:diamond: 23/5,occultism:crushing/diamond_dust_from_ore
+minecraft:emerald_ore,True,True,fortune_bypass,emerald: 6.0,fortune_bypass,emerald: 9.0,minecraft:emerald: 23/5,occultism:crushing/emerald_dust_from_ore
+minecraft:gold_ore,True,True,fortune_inputs,gold: 18.4,fortune_inputs,gold: 27.6,minecraft:raw_gold: 23/5,Diamond Fortune VIII
+minecraft:iron_ore,True,True,fortune_inputs,iron: 18.4,fortune_inputs,iron: 27.6,minecraft:raw_iron: 23/5,Diamond Fortune VIII
+minecraft:lapis_ore,True,True,fortune_inputs,lapis: 29.9,fortune_inputs,lapis: 29.9,minecraft:lapis_lazuli: 299/10,Diamond Fortune VIII
+minecraft:nether_gold_ore,True,True,fortune_bypass,gold: 4.0,fortune_bypass,gold: 6.0,minecraft:gold_nugget: 92/5,occultism:crushing/gold_dust_from_ore
+minecraft:nether_quartz_ore,True,True,fortune_bypass,quartz: 6.0,fortune_bypass,quartz: 9.0,minecraft:quartz: 23/5,occultism:crushing/quartz_dust_from_ore
+minecraft:redstone_ore,True,True,fortune_inputs,redstone: 8.5,fortune_bypass,redstone: 12.0,minecraft:redstone: 17/2,Diamond Fortune VIII
+modern_industrialization:antimony_ore,True,True,fortune_inputs,antimony: 18.4,fortune_inputs,antimony: 27.6,modern_industrialization:raw_antimony: 23/5,Diamond Fortune VIII
+modern_industrialization:bauxite_ore,True,True,fortune_inputs,bauxite: 4.6,fortune_bypass,bauxite: 6.0,modern_industrialization:bauxite_dust: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_antimony_ore,True,True,fortune_inputs,antimony: 18.4,fortune_inputs,antimony: 27.6,modern_industrialization:raw_antimony: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_bauxite_ore,True,True,fortune_inputs,bauxite: 4.6,fortune_bypass,bauxite: 6.0,modern_industrialization:bauxite_dust: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,modern_industrialization:raw_lead: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_lignite_coal_ore,True,True,fortune_inputs,lignite_coal: 4.6,fortune_bypass,lignite_coal: 6.0,modern_industrialization:lignite_coal: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_monazite_ore,True,True,fortune_inputs,monazite: 4.6,fortune_bypass,monazite: 6.0,modern_industrialization:monazite_dust: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,modern_industrialization:raw_nickel: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_salt_ore,True,True,fortune_inputs,salt: 4.6,fortune_bypass,salt: 6.0,modern_industrialization:salt_dust: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,modern_industrialization:raw_tin: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_tungsten_ore,True,True,fortune_inputs,tungsten: 18.4,fortune_inputs,tungsten: 27.6,modern_industrialization:raw_tungsten: 23/5,Diamond Fortune VIII
+modern_industrialization:deepslate_uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,modern_industrialization:raw_uranium: 23/5,Diamond Fortune VIII
+modern_industrialization:iridium_ore,True,True,fortune_inputs,iridium: 18.4,fortune_inputs,iridium: 27.6,modern_industrialization:raw_iridium: 23/5,Diamond Fortune VIII
+modern_industrialization:lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,modern_industrialization:raw_lead: 23/5,Diamond Fortune VIII
+modern_industrialization:lignite_coal_ore,True,True,fortune_inputs,lignite_coal: 4.6,fortune_bypass,lignite_coal: 6.0,modern_industrialization:lignite_coal: 23/5,Diamond Fortune VIII
+modern_industrialization:monazite_ore,True,True,fortune_inputs,monazite: 4.6,fortune_bypass,monazite: 6.0,modern_industrialization:monazite_dust: 23/5,Diamond Fortune VIII
+modern_industrialization:nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,modern_industrialization:raw_nickel: 23/5,Diamond Fortune VIII
+modern_industrialization:platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,modern_industrialization:raw_platinum: 23/5,Diamond Fortune VIII
+modern_industrialization:quartz_ore,True,True,fortune_bypass,quartz: 6.0,fortune_bypass,quartz: 9.0,minecraft:quartz: 23/5,occultism:crushing/quartz_dust_from_ore
+modern_industrialization:salt_ore,True,True,fortune_inputs,salt: 4.6,fortune_bypass,salt: 6.0,modern_industrialization:salt_dust: 23/5,Diamond Fortune VIII
+modern_industrialization:tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,modern_industrialization:raw_tin: 23/5,Diamond Fortune VIII
+modern_industrialization:titanium_ore,True,True,fortune_inputs,titanium: 18.4,fortune_inputs,titanium: 27.6,modern_industrialization:raw_titanium: 23/5,Diamond Fortune VIII
+modern_industrialization:tungsten_ore,True,True,fortune_inputs,tungsten: 18.4,fortune_inputs,tungsten: 27.6,modern_industrialization:raw_tungsten: 23/5,Diamond Fortune VIII
+modern_industrialization:uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,modern_industrialization:raw_uranium: 23/5,Diamond Fortune VIII
+mysticalagradditions:end_inferium_ore,True,True,fortune_inputs,mysticalagriculture:inferium_essence: 18.4,fortune_inputs,mysticalagriculture:inferium_essence: 18.4,mysticalagriculture:inferium_essence: 92/5,Diamond Fortune VIII
+mysticalagradditions:end_prosperity_ore,True,True,fortune_inputs,mysticalagriculture:prosperity_shard: 16.1,fortune_inputs,mysticalagriculture:prosperity_shard: 16.1,mysticalagriculture:prosperity_shard: 161/10,Diamond Fortune VIII
+mysticalagradditions:nether_inferium_ore,True,True,fortune_inputs,mysticalagriculture:inferium_essence: 18.4,fortune_inputs,mysticalagriculture:inferium_essence: 18.4,mysticalagriculture:inferium_essence: 92/5,Diamond Fortune VIII
+mysticalagradditions:nether_prosperity_ore,True,True,fortune_inputs,mysticalagriculture:prosperity_shard: 16.1,fortune_inputs,mysticalagriculture:prosperity_shard: 16.1,mysticalagriculture:prosperity_shard: 161/10,Diamond Fortune VIII
+mysticalagriculture:deepslate_inferium_ore,True,True,fortune_inputs,mysticalagriculture:inferium_essence: 13.8,fortune_inputs,mysticalagriculture:inferium_essence: 13.8,mysticalagriculture:inferium_essence: 69/5,Diamond Fortune VIII
+mysticalagriculture:deepslate_prosperity_ore,True,True,fortune_inputs,mysticalagriculture:prosperity_shard: 11.5,fortune_inputs,mysticalagriculture:prosperity_shard: 11.5,mysticalagriculture:prosperity_shard: 23/2,Diamond Fortune VIII
+mysticalagriculture:inferium_ore,True,True,fortune_inputs,mysticalagriculture:inferium_essence: 13.8,fortune_inputs,mysticalagriculture:inferium_essence: 13.8,mysticalagriculture:inferium_essence: 69/5,Diamond Fortune VIII
+mysticalagriculture:prosperity_ore,True,True,fortune_inputs,mysticalagriculture:prosperity_shard: 11.5,fortune_inputs,mysticalagriculture:prosperity_shard: 11.5,mysticalagriculture:prosperity_shard: 23/2,Diamond Fortune VIII
+mysticalagriculture:soulium_ore,True,True,fortune_inputs,mysticalagriculture:soulium_dust: 9.2,fortune_inputs,mysticalagriculture:soulium_dust: 9.2,mysticalagriculture:soulium_dust: 46/5,Diamond Fortune VIII
+neovitae:dungeon_ore,True,True,fortune_inputs,hellforged: 4.6,fortune_inputs,hellforged: 4.6,neovitae:raw_demonite: 23/5,Diamond Fortune VIII
+occultism:iesnium_ore,True,False,fortune_bypass,iesnium: 4.0,fortune_bypass,iesnium: 6.0,occultism:raw_iesnium: 23/5,occultism:crushing/iesnium_dust_from_ore
+occultism:silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,occultism:raw_silver: 23/5,Diamond Fortune VIII
+occultism:silver_ore_deepslate,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,occultism:raw_silver: 23/5,Diamond Fortune VIII
+oritech:deepslate_nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,oritech:raw_nickel: 23/5,Diamond Fortune VIII
+oritech:deepslate_platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,oritech:raw_platinum: 23/5,Diamond Fortune VIII
+oritech:deepslate_uranium_ore,True,True,fortune_inputs,uranium: 18.4,fortune_inputs,uranium: 27.6,oritech:raw_uranium: 23/5,Diamond Fortune VIII
+oritech:endstone_platinum_ore,True,True,fortune_inputs,platinum: 18.4,fortune_inputs,platinum: 27.6,oritech:raw_platinum: 23/5,Diamond Fortune VIII
+oritech:nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,oritech:raw_nickel: 23/5,Diamond Fortune VIII
+powah:deepslate_uraninite_ore,True,True,fortune_inputs,uraninite: 9.2,fortune_inputs,uraninite: 9.2,powah:uraninite_raw: 46/5,Diamond Fortune VIII
+powah:deepslate_uraninite_ore_dense,True,True,fortune_inputs,uraninite: 18.4,fortune_inputs,uraninite: 18.4,powah:uraninite_raw: 92/5,Diamond Fortune VIII
+powah:deepslate_uraninite_ore_poor,True,True,fortune_inputs,uraninite: 4.6,fortune_inputs,uraninite: 4.6,powah:uraninite_raw: 23/5,Diamond Fortune VIII
+powah:uraninite_ore,True,True,fortune_inputs,uraninite: 9.2,fortune_inputs,uraninite: 9.2,powah:uraninite_raw: 46/5,Diamond Fortune VIII
+powah:uraninite_ore_dense,True,True,fortune_inputs,uraninite: 18.4,fortune_inputs,uraninite: 18.4,powah:uraninite_raw: 92/5,Diamond Fortune VIII
+powah:uraninite_ore_poor,True,True,fortune_inputs,uraninite: 4.6,fortune_inputs,uraninite: 4.6,powah:uraninite_raw: 23/5,Diamond Fortune VIII
+railcraft:deepslate_lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,railcraft:lead_raw: 23/5,Diamond Fortune VIII
+railcraft:deepslate_nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,railcraft:nickel_raw: 23/5,Diamond Fortune VIII
+railcraft:deepslate_silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,railcraft:silver_raw: 23/5,Diamond Fortune VIII
+railcraft:deepslate_sulfur_ore,True,True,fortune_inputs,sulfur: 16.1,fortune_inputs,sulfur: 16.1,railcraft:sulfur_dust: 161/10,Diamond Fortune VIII
+railcraft:deepslate_tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,railcraft:tin_raw: 23/5,Diamond Fortune VIII
+railcraft:deepslate_zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,railcraft:zinc_raw: 23/5,Diamond Fortune VIII
+railcraft:firestone_ore,True,True,preserve_ore,,preserve_ore,,railcraft:firestone_ore: 1,No supported whole-ore route; tool restriction or ore drops itself. Keep the block for its own mod.
+railcraft:lead_ore,True,True,fortune_inputs,lead: 18.4,fortune_inputs,lead: 27.6,railcraft:lead_raw: 23/5,Diamond Fortune VIII
+railcraft:nickel_ore,True,True,fortune_inputs,nickel: 18.4,fortune_inputs,nickel: 27.6,railcraft:nickel_raw: 23/5,Diamond Fortune VIII
+railcraft:saltpeter_ore,True,True,fortune_inputs,saltpeter: 18.4,fortune_inputs,saltpeter: 18.4,railcraft:saltpeter_dust: 92/5,Diamond Fortune VIII
+railcraft:silver_ore,True,True,fortune_inputs,silver: 18.4,fortune_inputs,silver: 27.6,railcraft:silver_raw: 23/5,Diamond Fortune VIII
+railcraft:sulfur_ore,True,True,fortune_inputs,sulfur: 16.1,fortune_inputs,sulfur: 16.1,railcraft:sulfur_dust: 161/10,Diamond Fortune VIII
+railcraft:tin_ore,True,True,fortune_inputs,tin: 18.4,fortune_inputs,tin: 27.6,railcraft:tin_raw: 23/5,Diamond Fortune VIII
+railcraft:zinc_ore,True,True,fortune_inputs,zinc: 18.4,fortune_inputs,zinc: 27.6,railcraft:zinc_raw: 23/5,Diamond Fortune VIII
+regions_unexplored:raw_redstone_block,True,True,fortune_bypass,redstone: 8.0,fortune_bypass,redstone: 12.0,regions_unexplored:raw_redstone_block: 1,occultism:crushing/redstone_dust_from_ore
+rftoolsbase:dimensionalshard_end,True,True,fortune_inputs,rftoolsbase:dimensionalshard: 8.5,fortune_inputs,rftoolsbase:dimensionalshard: 8.5,rftoolsbase:dimensionalshard: 17/2,Diamond Fortune VIII
+rftoolsbase:dimensionalshard_nether,True,True,fortune_inputs,rftoolsbase:dimensionalshard: 8.5,fortune_inputs,rftoolsbase:dimensionalshard: 8.5,rftoolsbase:dimensionalshard: 17/2,Diamond Fortune VIII
+rftoolsbase:dimensionalshard_overworld,True,True,fortune_inputs,rftoolsbase:dimensionalshard: 8.5,fortune_inputs,rftoolsbase:dimensionalshard: 8.5,rftoolsbase:dimensionalshard: 17/2,Diamond Fortune VIII
+silentgear:azure_silver_ore,True,False,fortune_bypass,azure_silver: 4.0,fortune_bypass,azure_silver: 6.0,silentgear:raw_azure_silver: 23/5,occultism:crushing/azure_silver_dust_from_ore
+silentgear:blackstone_crimson_iron_ore,True,True,fortune_inputs,crimson_iron: 18.4,fortune_inputs,crimson_iron: 27.6,silentgear:raw_crimson_iron: 23/5,Diamond Fortune VIII
+silentgear:bort_ore,True,True,fortune_inputs,bort: 4.6,fortune_inputs,bort: 4.6,silentgear:bort: 23/5,Diamond Fortune VIII
+silentgear:crimson_iron_ore,True,True,fortune_inputs,crimson_iron: 18.4,fortune_inputs,crimson_iron: 27.6,silentgear:raw_crimson_iron: 23/5,Diamond Fortune VIII
+silentgear:deepslate_bort_ore,True,True,fortune_inputs,bort: 4.6,fortune_inputs,bort: 4.6,silentgear:bort: 23/5,Diamond Fortune VIII
+theurgy:deepslate_sal_ammoniac_ore,True,True,fortune_inputs,sal_ammoniac: 4.6,fortune_inputs,sal_ammoniac: 4.6,theurgy:sal_ammoniac_crystal: 23/5,Diamond Fortune VIII
+theurgy:sal_ammoniac_ore,True,True,fortune_inputs,sal_ammoniac: 4.6,fortune_inputs,sal_ammoniac: 4.6,theurgy:sal_ammoniac_crystal: 23/5,Diamond Fortune VIII
+undergarden:depthrock_cloggrum_ore,True,True,fortune_inputs,cloggrum: 4.6,fortune_inputs,cloggrum: 4.6,undergarden:raw_cloggrum: 23/5,Diamond Fortune VIII
+undergarden:depthrock_coal_ore,True,True,fortune_inputs,minecraft:coal: 4.6,fortune_bypass,minecraft:coal: 6.0,minecraft:coal: 23/5,Diamond Fortune VIII
+undergarden:depthrock_diamond_ore,True,True,fortune_bypass,diamond: 6.0,fortune_bypass,diamond: 9.0,minecraft:diamond: 23/5,occultism:crushing/diamond_dust_from_ore
+undergarden:depthrock_gold_ore,True,True,fortune_bypass,gold: 4.0,fortune_bypass,gold: 6.0,minecraft:gold_nugget: 92/5,occultism:crushing/gold_dust_from_ore
+undergarden:depthrock_iron_ore,True,True,fortune_bypass,iron: 4.0,fortune_bypass,iron: 6.0,minecraft:iron_nugget: 92/5,occultism:crushing/iron_dust_from_ore
+undergarden:depthrock_regalium_ore,True,True,fortune_inputs,regalium: 4.6,fortune_inputs,regalium: 4.6,undergarden:regalium_crystal: 23/5,Diamond Fortune VIII
+undergarden:depthrock_utherium_ore,True,True,fortune_inputs,undergarden:utheric_cluster: 4.6,fortune_inputs,undergarden:utheric_cluster: 4.6,undergarden:utheric_cluster: 23/5,Diamond Fortune VIII
+undergarden:dreadrock_rogdorium_ore,True,False,smelter_inputs,rogdorium: 1.0,smelter_inputs,rogdorium: 1.0,undergarden:rogdorium: 23/5,undergarden:smelt_dreadrock_rogdorium_ore
+undergarden:dreadrock_utherium_ore,True,False,smelter_inputs,undergarden:utheric_cluster: 1.0,smelter_inputs,undergarden:utheric_cluster: 1.0,undergarden:utheric_cluster: 23/5,undergarden:smelt_depthrock_utherium_ore
+undergarden:shiverstone_cloggrum_ore,True,True,fortune_inputs,cloggrum: 4.6,fortune_inputs,cloggrum: 4.6,undergarden:raw_cloggrum: 23/5,Diamond Fortune VIII
+undergarden:shiverstone_coal_ore,True,True,fortune_inputs,minecraft:coal: 4.6,fortune_bypass,minecraft:coal: 6.0,minecraft:coal: 23/5,Diamond Fortune VIII
+undergarden:shiverstone_diamond_ore,True,True,fortune_bypass,diamond: 6.0,fortune_bypass,diamond: 9.0,minecraft:diamond: 23/5,occultism:crushing/diamond_dust_from_ore
+undergarden:shiverstone_froststeel_ore,True,True,fortune_inputs,froststeel: 4.6,fortune_inputs,froststeel: 4.6,undergarden:raw_froststeel: 23/5,Diamond Fortune VIII
+undergarden:shiverstone_iron_ore,True,True,fortune_bypass,iron: 4.0,fortune_bypass,iron: 6.0,minecraft:iron_nugget: 92/5,occultism:crushing/iron_dust_from_ore
+undergarden:shiverstone_regalium_ore,True,True,fortune_inputs,regalium: 4.6,fortune_inputs,regalium: 4.6,undergarden:regalium_crystal: 23/5,Diamond Fortune VIII
+undergarden:shiverstone_utherium_ore,True,True,fortune_inputs,undergarden:utheric_cluster: 4.6,fortune_inputs,undergarden:utheric_cluster: 4.6,undergarden:utheric_cluster: 23/5,Diamond Fortune VIII
+undergarden:tremblecrust_utherium_ore,True,True,fortune_inputs,undergarden:utheric_cluster: 4.6,fortune_inputs,undergarden:utheric_cluster: 4.6,undergarden:utheric_cluster: 23/5,Diamond Fortune VIII
+xycraft_world:aluminum_ore_deepslate,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,xycraft_world:raw_aluminum: 23/5,Diamond Fortune VIII
+xycraft_world:aluminum_ore_kivi,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,xycraft_world:raw_aluminum: 23/5,Diamond Fortune VIII
+xycraft_world:aluminum_ore_stone,True,True,fortune_inputs,aluminum: 18.4,fortune_inputs,aluminum: 27.6,xycraft_world:raw_aluminum: 23/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_deepslate_blue,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_blue: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_deepslate_dark,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_dark: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_deepslate_green,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_green: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_deepslate_light,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_light: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_deepslate_red,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_red: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_kivi_blue,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_blue: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_kivi_dark,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_dark: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_kivi_green,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_green: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_kivi_light,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_light: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_kivi_red,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_red: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_stone_blue,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_blue: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_stone_dark,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_dark: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_stone_green,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_green: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_stone_light,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_light: 46/5,Diamond Fortune VIII
+xycraft_world:xychorium_ore_stone_red,True,True,fortune_inputs,xychorium: 9.2,fortune_inputs,xychorium: 9.2,xycraft_world:xychorium_gem_red: 46/5,Diamond Fortune VIII

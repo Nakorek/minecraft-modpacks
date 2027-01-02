@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "Local script-engine, item/tag/recipe data and buffer-topology validation; not a live installed GUI test.",
+  "fortune_on_breaker_pickaxe": 8,
+  "miner_lamp_fortune_counted_again": false,
+  "ore_candidates": 294,
+  "profiles": {
+    "3": {
+      "status": "PASS",
+      "ore_routes": {
+        "fortune_bypass": 59,
+        "fortune_inputs": 227,
+        "preserve_ore": 6,
+        "smelter_inputs": 2
+      },
+      "tag_members": {
+        "smelter_inputs": 131,
+        "crystallizer_inputs": 52,
+        "storage_outputs": 89,
+        "direct_storage": 579,
+        "fortune_inputs": 227,
+        "fortune_bypass": 381
+      },
+      "all_ore_candidates_accounted_for": true,
+      "all_registered_members": true,
+      "initial_routes_exclusive": true,
+      "pre_crusher_routes_exclusive": true,
+      "all_pre_crusher_items_supported": true,
+      "all_crusher_outputs_routed_once": true,
+      "all_smelter_inputs_have_recipe_after_configured_unification": true,
+      "all_crystallizer_inputs_have_compatible_recipe": true,
+      "complete_materials_skip_crushing": true,
+      "secondary_fortune_drops_routed": true,
+      "rhino_execution_and_reload_idempotence": true
+    },
+    "4": {
+      "status": "PASS",
+      "ore_routes": {
+        "fortune_bypass": 84,
+        "fortune_inputs": 202,
+        "preserve_ore": 6,
+        "smelter_inputs": 2
+      },
+      "tag_members": {
+        "smelter_inputs": 131,
+        "crystallizer_inputs": 52,
+        "storage_outputs": 89,
+        "direct_storage": 579,
+        "fortune_inputs": 202,
+        "fortune_bypass": 407
+      },
+      "all_ore_candidates_accounted_for": true,
+      "all_registered_members": true,
+      "initial_routes_exclusive": true,
+      "pre_crusher_routes_exclusive": true,
+      "all_pre_crusher_items_supported": true,
+      "all_crusher_outputs_routed_once": true,
+      "all_smelter_inputs_have_recipe_after_configured_unification": true,
+      "all_crystallizer_inputs_have_compatible_recipe": true,
+      "complete_materials_skip_crushing": true,
+      "secondary_fortune_drops_routed": true,
+      "rhino_execution_and_reload_idempotence": true
+    }
+  },
+  "script_sha256": "36cbfc710f5829c4e49b5c450dbe6938e0c2f4c18a18017ea92c6a3792ed9f81",
+  "server_scripts_changed": false,
+  "server_reload_executed": false
+}

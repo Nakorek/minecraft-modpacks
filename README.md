@@ -63,10 +63,11 @@ przez `scripts/update-atm10a.sh`. Paczki Fabric i Scadrial mają oddzielne skryp
 - [Occultism — przerób surowców w tierze 3 i 4](docs/atm10a/occultism-przerob-surowcow-t3-t4.md):
   kolejność obróbki rud, Raw i pyłów, uzysk obu tierów oraz porównanie z Fortune.
   Zestawienie dotyczy wspólnej paczki Rosharu i QuestionMarka.
-  [Dokładny opis pięciu tagów Pipez](docs/atm10a/occultism-przerob-surowcow-t3-t4.md#pięć-tagów-filtrów-pipez)
-  zawiera nazwy do skopiowania, kierunki przesyłu i ustawienia Fortune VI.
-  Pięć tagów jest częścią paczki pobieranej przez Prism; instrukcja opisuje
-  filtry oraz aktywację na obu serwerach.
+  [Dokładny opis sześciu tagów Pipez](docs/atm10a/occultism-przerob-surowcow-t3-t4.md#sześć-tagów-filtrów-pipez)
+  zawiera nazwy do skopiowania, układ beczek, obejście Crusherów i profil Fortune VIII.
+  [Pełny audyt 294 identyfikatorów rud](docs/atm10a/occultism-routing-audit.md)
+  podaje drogę i uzysk T3/T4. **Sześć tagów wgrano na oba serwery; na QuestionMarku
+  działają po `/reload`, Roshar wczyta je przy starcie.** Prism pobiera skrypt przez Packwiz.
 - [Occultism — ochrona minerów przed zniszczeniem](docs/atm10a.md#ochrona-minerów-occultism-przed-zniszczeniem):
   `minerOutputBeforeBreak = true` na obu serwerach i w konfiguracji dla Prisma.
   Zużyty miner trafia do wyjścia Dimensional Mineshaft, skąd można odebrać go do naprawy.

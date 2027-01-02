@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "server": "QuestionMark",
+  "profile": "Diamond Fortune VIII, T3",
+  "reload_complete": true,
+  "kubejs_errors": 0,
+  "all_six_tags_exactly_match_audit": true,
+  "tag_counts": {
+    "kubejs:occultism/smelter_inputs": 131,
+    "kubejs:occultism/crystallizer_inputs": 52,
+    "kubejs:occultism/storage_outputs": 89,
+    "kubejs:occultism/direct_storage": 579,
+    "kubejs:occultism/fortune_inputs": 227,
+    "kubejs:occultism/fortune_bypass": 381
+  },
+  "exclusive_at_each_sorting_stage": true,
+  "script_sha256": "36cbfc710f5829c4e49b5c450dbe6938e0c2f4c18a18017ea92c6a3792ed9f81",
+  "examples": {
+    "minecraft:obsidian": "direct_storage",
+    "minecraft:crying_obsidian": "direct_storage",
+    "minecraft:lapis_lazuli": "direct_storage",
+    "minecraft:magma_block": "initial storage fallback",
+    "mysticalagriculture:inferium_ore": "fortune_inputs",
+    "actuallyadditions:black_quartz_ore": "fortune_bypass",
+    "neovitae:black_quartz_dust": "crystallizer_inputs",
+    "draconicevolution:draconium_dust": "smelter_inputs"
+  },
+  "gui_pipeline_tested": false,
+  "unrelated_pack_log_messages_not_part_of_this_validation": true
+}

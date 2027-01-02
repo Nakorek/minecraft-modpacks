@@ -28,7 +28,7 @@ nazwę potrzebnego moda lub urządzenia.
 - [Clumps z Mekanism](#clumps-z-mekanism)
 - [Gotowe sztabki i stopy](#gotowe-sztabki-i-stopy-jako-wejście-crushera)
 - [Przepływ przedmiotów](#jak-ustawić-przepływ-przedmiotów)
-- [Pięć tagów filtrów Pipez](#pięć-tagów-filtrów-pipez)
+- [Sześć tagów filtrów Pipez](#sześć-tagów-filtrów-pipez)
 
 ## Jak czytać zestawienie
 
@@ -44,11 +44,14 @@ nazwę potrzebnego moda lub urządzenia.
 - Wyższe Fortune może zmienić zwycięską metodę. Progi są w sekcji
   [Wyższe poziomy Fortune](#wyższe-poziomy-fortune).
 
-Gotowe tagi automatyzacji mają osobny profil: **diamentowy kilof z Fortune VI
+Gotowe tagi automatyzacji mają osobny profil: **diamentowy kilof z Fortune VIII
 i Crushery T3**, z możliwością przełączenia na T4. Szczegóły są w sekcji
-[Pięć tagów filtrów Pipez](#pięć-tagów-filtrów-pipez).
+[Sześć tagów filtrów Pipez](#sześć-tagów-filtrów-pipez).
 
 ## Szybki wybór linii
+
+Poniższy skrót odpowiada porównaniu z Fortune III. Gotowe filtry niżej mają
+osobny, przeliczony profil Fortune VIII.
 
 | Co przerabiasz | Zalecana kolejność |
 | --- | --- |
@@ -57,7 +60,7 @@ i Crushery T3**, z możliwością przełączenia na T4. Szczegóły są w sekcji
 | Coal | Silk Touch → Coal Ore → Crusher → Coal Dust → Crystallizer → Coal |
 | Redstone | Silk Touch → Redstone Ore → Crusher → gotowy Redstone |
 | Ancient Debris | Wydobyty Ancient Debris → Crusher → Netherite Scrap Dust → Smelter → Netherite Scrap |
-| Black Quartz | Silk Touch → Black Quartz Ore → Crystallizer → Black Quartz |
+| Black Quartz | Silk Touch → Black Quartz Ore → Crusher → Black Quartz Dust → Crystallizer → Black Quartz |
 | Dark Gem, siarka Railcraft, Saltpeter | Zastosuj osobne wiersze z sekcji wyjątków |
 
 **Block of Raw Copper i Block of Copper to różne wejścia.** Pierwszy zawiera
@@ -185,10 +188,12 @@ podnosi uzysk do 9.
 
 ### Black Quartz
 
-**Silk Touch → Black Quartz Ore → Crystallizer.**
-Wynik to **4 Black Quartz w T3** i **6 w T4** na rudę.
-W aktualnej paczce dostępny jest przepis bezpośredniej krystalizacji.
-Definicja kruszenia wymaga osobnego pyłu Black Quartz, którego tag jest pusty.
+**Silk Touch → Black Quartz Ore → Crusher → Black Quartz Dust → Crystallizer.**
+Wynik to **6 Black Quartz w T3** i **9 w T4** na rudę.
+Odczyt działającego QuestionMarka potwierdził `neovitae:black_quartz_dust`
+w `c:dusts/black_quartz`; ten wariant jest tworzony dynamicznie i nie był widoczny
+w poprzednim odczycie samych JAR-ów. Bezpośredni Crystallizer nadal działa,
+ale daje mniej: 4 / 6. Przy Fortune VIII lepsza pozostaje pełna linia Crushera.
 
 ### Dark Gem z EvilCraft
 
@@ -292,7 +297,7 @@ której dotyczy porównanie.
 | Lapis Ore z Minecraft — bazowo 4–9 | **V** | **VIII** |
 | Redstone Ore z Minecraft — bazowo 4–5 | **VIII** | **XVI** |
 | Fluorite Ore z Mekanism — bazowo 2–4 | **VII** | **XI** |
-| Black Quartz Ore z Actually Additions — porównanie z bezpośrednim Crystallizerem | **VII** | **XI** |
+| Black Quartz Ore z Actually Additions — porównanie z pełną linią Crusher → Dust → Crystallizer | **XI** | **XVII** |
 | Dark Ore z EvilCraft — z odzyskaniem dodatkowego Dark Gem Crushed | **I** | **IV** |
 | Sulfur Ore z Railcraft — bazowo 2–5 | **II** | **IV** |
 | Saltpeter Ore z Railcraft — bazowo 3–5 | **I** | **II** |
@@ -312,6 +317,7 @@ z innych maszyn.
 | Amethyst Dust | Amethyst Shard |
 | Arcane Crystal Dust | Arcane Crystal |
 | Certus Quartz Dust | Certus Quartz Crystal |
+| Black Quartz Dust (NeoVitae) | Black Quartz |
 | Charcoal Dust | Charcoal |
 | Cinnabar Dust | Cinnabar |
 | Coal Dust | Coal |
@@ -468,163 +474,182 @@ Furnace lub Blast Furnace Minecrafta przywracający tę samą grupę sztabek.
 2. W linii diamentów podawaj całą rudę Crusherowi, a wyprodukowany pył
    Crystallizerowi. To zachowuje uzysk 6 / 9 na rudę.
 3. W linii metali podawaj Raw lub Block of Raw. Pyły kieruj do Smeltera.
-4. Black Quartz Ore skieruj bezpośrednio do Crystallizera.
+4. Black Quartz Ore skieruj do Crushera, a uzyskany Black Quartz Dust do Crystallizera.
 5. Gotowe sztabki, kamienie szlachetne i gotowe proszki kieruj do magazynu.
 6. Wspólny bufor wejściowy wymaga filtrów według materiałów i etapów
    wskazanych w tabelach, żeby każdy duch dostawał właściwe wejście.
 
-## Pięć tagów filtrów Pipez
+<a id="pięć-tagów-filtrów-pipez"></a>
 
-**Wdrożenie 2027-01-01:** skrypt jest częścią wspólnej paczki Packwiz i został
-wgrany na oba serwery. Na **QuestionMarku tagi działają po `/reload`**;
-ich zawartość sprawdzono na działającym serwerze. **Roshar wczyta je przy
-następnym uruchomieniu** — podczas wdrożenia pozostał wyłączony.
-Prism pobierze skrypt przy następnym uruchomieniu instancji.
+## Sześć tagów filtrów Pipez
 
-[Aktywny skrypt z pełną zawartością pięciu tagów](../../neoforge/atm10a/kubejs/server_scripts/modpack/occultism_routing_tags.js).
-Do pola **Item/Tag** w Pipez wpisuj pełną nazwę z tabeli, razem z `#`.
-W kodzie można sprawdzić wszystkie materiały należące do poszczególnych grup.
+Kopia skryptu do wglądu: [occultism-routing-tags.js](occultism-routing-tags.js).
 
-Skrypt `kubejs/server_scripts/modpack/occultism_routing_tags.js` definiuje dwa
-tagi wyboru drogi przed Crusherami oraz trzy tagi ich produktów.
-Profil wejściowy jest dobrany dla **diamentowego kilofa z Fortune VI
-oraz Crusherów T3**. Trzy filtry produktów działają także z T4.
+**Wdrożenie 2027-01-02:** poprawione sześć tagów wgrano na **Roshar i QuestionMark**.
+Na **QuestionMarku wykonano `/reload`** i odczytano wszystkie sześć tagów:
+ich pełna zawartość odpowiada profilowi Fortune VIII / T3, bez błędów KubeJS.
+**Roshar pozostaje zatrzymany i wczyta poprawkę przy następnym starcie.**
+Skrypt jest objęty indeksem Packwiz; Prism pobierze go przy następnym uruchomieniu instancji.
 
-| Cel rury | Wpis w polu Item/Tag | Przykłady |
-| --- | --- | --- |
-| Automat stawiający i kopiący rudę z Fortune VI | `#kubejs:occultism/fortune_inputs` | Copper Ore, Iron Ore, zwykłe Gold Ore, Lapis Ore |
-| Bezpośrednio do Crusherów, z pominięciem Fortune | `#kubejs:occultism/fortune_bypass` | Diamond Ore, Emerald Ore, Nether Quartz Ore, Nether Gold Ore, Raw Copper |
-| Słój ze Smelterem | `#kubejs:occultism/smelter_inputs` | Iron Dust, Copper Dust, Gold Dust, Netherite Scrap Dust, Draconium Dust |
-| Słój z Crystallizerem | `#kubejs:occultism/crystallizer_inputs` | Diamond Dust, Quartz Dust, Coal Dust, Lapis Dust, Dark Gem Crushed, Black Quartz Ore |
-| Beczka wynikowa podpięta do Storage Lectern | `#kubejs:occultism/storage_outputs` | Redstone, Sulfur Dust, Salt, Saltpeter Dust, Blaze Powder, Bone Meal |
+Profil: diamentowy kilof **Fortune VIII, bez Silk Touch**, duchy **T3**.
+Fortune VIII na lampie minera zwiększa dopływ surowców; obróbkę pojedynczej
+rudy liczymy osobno, według kilofa w automacie Fortune.
 
-Do każdej gałęzi ustaw **Whitelist** oraz **Advanced Pipe Upgrade** lub wyższy.
-Przy wpisywaniu w Pipez zachowaj początkowy znak `#`.
+[Gotowy skrypt KubeJS](../../neoforge/atm10a/kubejs/server_scripts/modpack/occultism_routing_tags.js) ·
+[Pełny audyt 294 identyfikatorów rud](occultism-routing-audit.md) ·
+[Tabela CSV](occultism-routing-audit.csv) · [Wynik testów](occultism-routing-validation.json)
 
-Po Crusherze najprostszy układ to trzy oddzielne linie Item Pipes wyciągające z trzech
-ścian beczki pod Crusherem. Każda linia prowadzi wyłącznie do swojego celu
-i ma jeden z powyższych filtrów. Oddziel te trzy sieci rur od siebie.
-Wspólna sieć wymaga dodatkowego wskazania celu każdego filtra przez
-Filter Destination Tool.
+### Sześć nazw do Pipez
 
-Rury podają składniki do słojów. Wyniki Smeltera i Crystallizera odbieraj
-z beczek stojących bezpośrednio pod tymi słojami. Beczki końcowe przypnij
-Dominion Wand do Storage Lectern. Beczka wejściowa oraz bufory po Crusherach
-pozostają poza magazynem Lecterna, co pozwala ręcznie kontrolować wsad.
+W polu **Item/Tag** używaj pełnej nazwy wraz z `#`.
 
-### Co obejmują tagi
-
-- **Smelter:** 45 grup pyłów, obejmujących na działającym QuestionMarku 122 typy
-  przedmiotów. Każdy ma zgodny przepis przetopu na sztabkę lub Netherite Scrap.
-- **Crystallizer:** 18 grup pyłów klejnotów i podobnych materiałów oraz Black
-  Quartz Ore, obejmujących łącznie 52 typy przedmiotów. Wszystkie mają przepis
-  dostępny w tierze 3.
-- **Storage:** 60 grup lub pojedynczych produktów, obejmujących 87 typów
-  przedmiotów. To gotowe materiały oraz półprodukty wymagające obróbki
-  poza tą linią trzech duchów.
-
-Liczebności odczytano komendą `kubejs list-tag minecraft:item <tag>` po
-przeładowaniu QuestionMarka. Wspólne tagi `c:` obejmują również dodatkowe
-warianty pyłów `neovitae:`, dlatego wynik jest większy niż w lokalnym odczycie
-samych danych z plików JAR (odpowiednio 101, 39 i 84). Filtry uwzględniają
-te warianty automatycznie; nie trzeba dopisywać ich osobno w rurach.
-
-Tag magazynowy zawiera również m.in. Titanium Dust, Tungsten Dust, Bauxite Dust,
-Monazite Dust, Dirty Dust oraz pyły stopów wymagające innych maszyn. Dzięki temu
-trafią do magazynu zamiast zatrzymać Smeltera lub Crystallizera. Pyły kamieni,
-obsydianu i lodu również trafiają do magazynu, żeby zachować je do przepisów.
-Echo Dust trafia do magazynu, ponieważ jego odtwarzanie wymaga Crystallizera T4.
-
-Pięć tagów tworzy rozłączne grupy. Wszystkie warianty wyników 200 aktywnych przepisów Crushera
-oraz dwóch dodatkowych przepisów Draconium z KubeJS mają dokładnie jeden cel.
-Nowe materiały dodane do paczki wymagają sprawdzenia i ewentualnego uzupełnienia
-list; wynik Crushera spoza trzech tagów produktowych pozostanie w buforze.
-
-Trzy filtry produktów służą do wyjścia Crushera. Do tej beczki trafiają pyły
-i inne wyniki kruszenia, a gotowe sztabki i kryształy z kolejnych duchów mają
-własne beczki. Black Quartz Ore jest w tagu Crystallizera i trafia do niego
-bezpośrednio, z pominięciem Fortune i Crushera.
-
-### Dwa filtry przed Fortune i Crusherami
-
-`#kubejs:occultism/fortune_inputs` obejmuje **136 odmian rud** wybranych
-dla diamentowego kilofa z Fortune VI i Crusherów T3.
-`#kubejs:occultism/fortune_bypass` obejmuje **403 typy wejściowe Crushera**:
-rudy z lepszym uzyskiem z całego bloku, bryłki Raw, bloki Raw, klejnoty
-i inne materiały, które mogą bezpośrednio trafić do kruszenia.
-
-| Przykład | Droga |
+| Tag | Zadanie |
 | --- | --- |
-| Copper Ore, Iron Ore, zwykłe Gold Ore | Fortune → Raw → Crusher → Smelter |
-| Diamond Ore, Emerald Ore, Nether Quartz Ore | Cała ruda → Crusher → Crystallizer |
-| Lapis Ore z Minecraft i DeeperDarker | Fortune VI → Lapis Lazuli → Crusher → Crystallizer |
-| Dark Ore z EvilCraft | Fortune VI → Dark Gem do Crushera; Dark Gem Crushed bezpośrednio do Crystallizera |
-| Sulfur Ore z Railcraft i Saltpeter Ore | Fortune VI → gotowy pył do magazynu |
-| Nether Gold Ore, Depthrock Gold Ore i Depthrock Iron Ore | Cała ruda → Crusher → Smelter; pomija słabszy drop samorodków |
-| Allthemodium, Vibranium, Unobtainium, Azure Silver Ore oraz Iesnium Ore | Cała ruda → Crusher; diamentowy Breaker ma ograniczenia narzędzia |
+| `#kubejs:occultism/fortune_inputs` | Rudy do automatu z Fortune VIII. |
+| `#kubejs:occultism/fortune_bypass` | Materiały omijające Fortune, do beczki przed Crusherami. Ostateczne rozdzielenie odbywa się w tej beczce. |
+| `#kubejs:occultism/smelter_inputs` | Pyły, niektóre Raw i dwie całe rudy nadające się już do Smeltera. |
+| `#kubejs:occultism/crystallizer_inputs` | Pyły i pokruszone klejnoty nadające się już do Crystallizera. |
+| `#kubejs:occultism/storage_outputs` | Gotowe wyniki Crusherów oraz półprodukty do zachowania na inną obróbkę. |
+| **`#kubejs:occultism/direct_storage`** | **Nowy, szósty filtr:** gotowe zasoby przed Crusherem, np. lapis, węgiel, Redstone, Inferium Essence, Prosperity Shard i obsydian. |
 
-#### Połączenie z poprzednimi trzema filtrami
+Tagi odpowiadają różnym etapom. `direct_storage` może pokrywać się z
+`fortune_bypass` i `storage_outputs`: gotowy materiał przechodzi przez
+pierwszy rozdzielacz, a następnie opuszcza linię przed Crusherem.
+Wyjścia z jednej beczki pozostają jednoznaczne przy ustawieniach poniżej.
 
-Z beczki wejściowej wyprowadź dwie filtrowane gałęzie: do automatu Fortune
-i bezpośrednio do Crusherów. Dla Black Quartz Ore możesz dodać gałąź do
-Crystallizera z istniejącym tagiem `crystallizer_inputs`.
+### Podłączenie do Twoich beczek
 
-**Wyjście Breakera skieruj do bufora rozdzielającego**, np. do tej samej
-beczki, która odbiera produkty Crusherów. W tym buforze użyj również filtra
-`fortune_bypass` prowadzącego do Crusherów: przepuści Raw i gotowe klejnoty
-z Fortune. Pozostałe trzy tagi skierują pyły do właściwego ducha lub magazynu.
-Każda gałąź potrzebuje oddzielnej sieci albo przypisanego celu filtra.
+Lampa minera pozostaje wykluczona osobnym filtrem na wyjściu pierwszej beczki.
 
-Do bufora rozdzielającego wracają wyniki Fortune i Crusherów. Gotowe produkty
-Smeltera oraz Crystallizera pozostają w oddzielnych beczkach końcowych
-podpiętych do Storage Lectern.
+#### Pierwsza beczka sortująca po Mineshafcie
 
-Przy Dark Ore powstają dwa różne rodzaje przedmiotów. **W Routerze z Breakerem
-umieść Vacuum Module przed Breaker Module**, z filtrem Whitelist na Dark Gem Crushed,
-żeby zebrać dodatkowy pył wypadający obok. Sam Breaker ma pojedynczy bufor
-i nie pomieści w nim równocześnie klejnotu oraz pyłu.
+| Wyjście | Tryb | Wpisy Item/Tag |
+| --- | --- | --- |
+| Automat Fortune | Whitelist | `fortune_inputs` |
+| Beczka łącząca przed Crusherami | Whitelist | `fortune_bypass` |
+| **Obejście do beczki sortującej za Crusherami** | Whitelist | `smelter_inputs` **oraz** `crystallizer_inputs` |
+| Pozostałe przedmioty do magazynu | Blacklist | `fortune_inputs`, `fortune_bypass`, `smelter_inputs`, `crystallizer_inputs` |
 
-#### Po przejściu na T4
+W tabelach skrócono nazwy — każdy wpis ma prefiks `#kubejs:occultism/`.
+Obejście obsłuży też całe rudy Dreadrock Rogdorium i Dreadrock Utherium:
+diamentowy kilof jest dla nich za słaby, a mają obsługiwany przepis przetopu.
 
-Przy Fortune VI Lapis daje średnio **23,5625 sztuki na rudę**, wobec 18
-z Crushera T3 i 27 z Crushera T4. Gdy oba Crushery będą T4, zmień w skrypcie
-`const crusherTier = 3` na `const crusherTier = 4` i przeładuj zasoby.
-Wtedy cztery odmiany Lapis Ore przejdą automatycznie do `fortune_bypass`.
-Nazwy filtrów w rurach pozostają te same.
+#### Beczka łącząca przed Crusherami
 
-Dobór sprawdzono na 219 rzeczywistych odmianach rud i ich tabelach dropu.
-Ograniczenia narzędzia sprawdzono z tagiem `minecraft:incorrect_for_diamond_tool`;
-Iesnium wyłączono z automatu ze względu na wymagania specjalnego kilofa.
-Zmiana poziomu Fortune lub rodzaju kilofa wymaga ponownego sprawdzenia doboru.
+Do tej beczki trafiają wyniki automatu Fortune oraz gałąź `fortune_bypass`.
 
-### Wgranie i aktywacja tagów
+| Wyjście | Tryb | Wpisy Item/Tag |
+| --- | --- | --- |
+| Magazyn | Whitelist | `direct_storage` |
+| **Obejście do beczki sortującej za Crusherami** | Whitelist | `smelter_inputs` **oraz** `crystallizer_inputs` |
+| Crushery | Blacklist | **`direct_storage`, `smelter_inputs`, `crystallizer_inputs`** |
 
-Ścieżka w aktywnej paczce to
-`neoforge/atm10a/kubejs/server_scripts/modpack/occultism_routing_tags.js`,
-a na serwerze i w instancji klienta:
-`kubejs/server_scripts/modpack/occultism_routing_tags.js`.
+Sama czarna lista `direct_storage` na rurze do Crusherów nie wystarczy.
+Z Fortune może wypaść Draconium Dust do Smeltera albo Dark Gem Crushed do
+Crystallizera. Takie produkty kierujemy obejściem do istniejącego rozdzielacza.
 
-Skrypt jest objęty indeksem Packwiz, więc Prism pobiera go razem z paczką.
-[Kopia w katalogu `docs/`](occultism-routing-tags.js) jest identycznym materiałem
-referencyjnym; serwer wykonuje tylko plik w `kubejs/server_scripts/modpack/`.
+#### Oddzielna beczka sortująca za Crusherami
 
-Po wgraniu pliku na serwer tagi wczytuje **`/reload` lub uruchomienie świata**.
-Samo `/kubejs reload server_scripts` nie stosuje zmian w danych tagów.
-[Wczytywanie skryptów KubeJS](https://kubejs.com/wiki/folder-structure/server-scripts/).
-Tagi przedmiotów synchronizuje serwer; po aktywacji do korzystania z nich
-nie trzeba ponownie uruchamiać klienta. Standardowy instalator repozytorium
-wdraża plik przy zatrzymanych obu serwerach, więc przy tej metodzie tagi
-wczyta ich start.
+Odbiera produkty Crusherów i oba opisane obejścia.
 
-Podział sprawdzono lokalnie: wykonanie w zainstalowanym Rhino,
-ponowne wczytanie obu profili T3/T4, rozłączność pięciu grup, 219 odmian rud,
-539 typów wejściowych i wyniki 202 przepisów Crushera. Po wdrożeniu QuestionMark
-potwierdził `Reloaded with no KubeJS errors!` i zakończenie przeładowania zasobów.
-Odczyt wszystkich pięciu tagów potwierdził odpowiednio **136, 403, 122, 52 i 87**
-typów przedmiotów oraz brak nakładania się grup. Nie wykonywano próby filtrów
-w GUI gry; Roshar pozostawiono do uruchomienia przez gracza.
+| Wyjście | Tryb | Wpis Item/Tag |
+| --- | --- | --- |
+| Smelter | Whitelist | `smelter_inputs` |
+| Crystallizer | Whitelist | `crystallizer_inputs` |
+| Magazyn | Whitelist | `storage_outputs` |
+
+Gotowe wyniki Smeltera i Crystallizera odbieraj z ich osobnych beczek pod słojami,
+podpiętych do Storage Lectern. Nie zawracaj ich do beczek wejściowych.
+
+W jednym Pipe Upgrade obowiązuje jeden tryb Whitelist/Blacklist dla wszystkich
+wpisów. Kilka tagów w Whitelist przepuszcza przedmiot pasujący do dowolnego z nich;
+Blacklist wyklucza wszystkie wymienione grupy. Użyj Advanced Pipe Upgrade lub
+wyższego oraz osobnych sieci rur albo jawnie przypisanych celów filtrów.
+
+Przy Dark Ore dodaj w Routerze **Vacuum Module przed Breaker Module**, z Whitelist
+na **Dark Gem Crushed**. Zbiera dodatkowy pył, którego nie pomieści pojedynczy
+bufor Breakera razem z klejnotami.
+
+### Co poprawiono
+
+| Przykład | Droga przy Fortune VIII i T3 | Średni lub stały wynik z jednej rudy |
+| --- | --- | ---: |
+| Inferium Ore | Fortune → esencja do magazynu | średnio 13,8 esencji |
+| Prosperity Ore | Fortune → odłamki do magazynu | średnio 11,5 odłamka |
+| Lapis Ore z Minecraft | Fortune → lapis prosto do magazynu | średnio 29,9 lapisu |
+| Coal Ore z Minecraft | Fortune → węgiel do magazynu | średnio 4,6 węgla |
+| Black Quartz Ore | Crusher → Black Quartz Dust → Crystallizer | 6 Black Quartz |
+| Dark Ore | Fortune → klejnoty do magazynu, Dark Gem Crushed obejściem do Crystallizera | średnio 13,5 Dark Gem łącznie |
+| Draconium Ore | Fortune → Draconium Dust obejściem do Smeltera | średnio 7 sztabek |
+| Obsidian / Crying Obsidian | magazyn, bez kruszenia | zachowanie bloku |
+
+Tag `c:dusts/black_quartz` na działającym QuestionMarku zawiera
+`neovitae:black_quartz_dust`. Poprzedni odczyt samych plików JAR tego nie wykrywał.
+Dlatego **Black Quartz Ore trafia teraz do Crushera**, zamiast bezpośrednio do
+Crystallizera: pełna linia daje 6 w T3 albo 9 w T4, zamiast 4 / 6.
+
+Spis obejmuje 282 identyfikatory z działającego `c:ores` oraz 12 dodatkowych,
+zarejestrowanych nazw kończących się na `_ore`. T3 wybiera 227 rud do Fortune,
+59 do Crusherów i 2 bezpośrednio do Smeltera. Sześć wyjątków trafia jako bloki
+do magazynu: Gravitite Ore, dwa Moon Stone Ore, dwa kompatybilne Silver Ore
+Mekanism i Firestone Ore. Szczegóły są w [pełnym audycie](occultism-routing-audit.md).
+
+### Przejście na T4
+
+Po ulepszeniu całej linii Crusherów i Crystallizera zmień w skrypcie
+`const processingTier = 3` na `const processingTier = 4`.
+Przeliczono oba profile; 25 odmian rud zmienia wtedy drogę. **Lapis pozostaje
+na Fortune VIII**, bo średnie 29,9 nadal przewyższa 27 z Crushera T4.
+Zmiana poziomu Fortune lub rodzaju kilofa wymaga ponownego audytu.
+
+### Testy i potwierdzenie wdrożenia
+
+Skrypt uruchomiono w zainstalowanym silniku Rhino dla T3 i T4, również dwukrotnie
+bez pozostawiania starych wpisów. Sprawdzono rozdzielenie na etapach wszystkich
+294 rud, wyników Fortune oraz aktywnych przepisów Crushera. Każdy materiał
+z grup Smeltera i Crystallizera ma odpowiadający mu przepis w użytych danych.
+
+Źródłem są aktualne rejestry przedmiotów i tagów QuestionMarka, przepisy
+zainstalowanej paczki, tabele łupów i konfiguracja Almost Unified.
+To weryfikacja danych, skryptu i podłączenia; nie test w GUI działającej farmy.
+Nie zmieniano inwentarzy, receptur, tabel łupów ani konfiguracji serwerów.
+
+Wdrożenie potwierdzono sumą SHA-256 identycznego skryptu na obu serwerach.
+Poprzednie pliki i manifest zapisano w historii `.atm10a-pair`.
+Po `/reload` QuestionMark zakończył wczytywanie komunikatem
+`Reloaded with no KubeJS errors!`. [Pełny wynik kontroli na serwerze](occultism-routing-live-validation.json).
+
+| Tag | Typy przedmiotów po przeładowaniu QuestionMarka |
+| --- | ---: |
+| `fortune_inputs` | 227 |
+| `fortune_bypass` | 381 |
+| `smelter_inputs` | 131 |
+| `crystallizer_inputs` | 52 |
+| `storage_outputs` | 89 |
+| `direct_storage` | 579 |
+
+Liczebności obejmują warianty materiałów, w tym dynamiczne pyły NeoVitae.
+Nie sumuj ich jako sześciu rozłącznych zbiorów — tagi służą różnym etapom.
+Sprawdzono rozłączność wyjść przy każdym rozdzielaczu. Nowe tagi synchronizuje
+serwer, więc na QuestionMarku można ich używać bez restartu klienta.
+Prism pobiera również plik skryptu przez Packwiz, aby utrzymać spójność paczki.
+
+**Pamiętaj o dodaniu obejścia do beczki sortującej ZA Crusherami, z Whitelist
+`smelter_inputs` + `crystallizer_inputs`, oraz tych samych dwóch tagów do
+Blacklist rury wchodzącej do Crusherów.**
 
 ## Źródła i granice porównania
+
+- Uzupełnienie sześciu filtrów korzysta z rejestru **50 456 przedmiotów**
+  i aktualnych tagów QuestionMarka. Porównano 282 identyfikatory `c:ores`
+  oraz 12 pozostałych zarejestrowanych nazw kończących się na `_ore`.
+  Wszystkie wpisy i wyjątki zawiera [pełny audyt](occultism-routing-audit.md).
+- Zweryfikowano dane 204 aktywnych definicji Crushera z zasobów paczki,
+  dwóch dodatkowych receptur KubeJS dla sztabek Draconium oraz 46 definicji
+  Crystallizera. Dobór składników przetopu uwzględnia konfigurację Almost Unified.
+  Nie eksportowano działającego Recipe Managera. Lokalne testy skryptu
+  uzupełniono odczytem wszystkich sześciu tagów po `/reload` QuestionMarka;
+  nadal nie zastępuje to próby gotowej farmy w GUI gry.
 
 - Wersję i przepisy odczytano z zainstalowanego
   `occultism-1.21.1-neoforge-1.224.4.jar`, katalogów
