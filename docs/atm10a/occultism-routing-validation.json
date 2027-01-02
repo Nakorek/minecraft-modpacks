@@ -17,7 +17,7 @@
         "smelter_inputs": 131,
         "crystallizer_inputs": 52,
         "storage_outputs": 89,
-        "direct_storage": 583,
+        "direct_storage": 585,
         "fortune_inputs": 227,
         "fortune_bypass": 381
       },
@@ -45,7 +45,7 @@
         "smelter_inputs": 131,
         "crystallizer_inputs": 52,
         "storage_outputs": 89,
-        "direct_storage": 583,
+        "direct_storage": 585,
         "fortune_inputs": 202,
         "fortune_bypass": 407
       },
@@ -62,7 +62,7 @@
       "rhino_execution_and_reload_idempotence": true
     }
   },
-  "script_sha256": "38e64b13823deac536535ca89e05a6ece7ffa14d29b93e34648784a9b09f2c80",
+  "script_sha256": "b8ffbde85e91b3b1c88e59a97bf3313d1e419d545b969235cda983d24686537d",
   "server_scripts_changed": false,
   "server_reload_executed": false
 }

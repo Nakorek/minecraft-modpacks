@@ -496,10 +496,11 @@ Skrypt jest objęty indeksem Packwiz; Prism pobierze go przy następnym uruchomi
 
 **Nowsze poprawki oczekują na aktywację:** do `direct_storage` dopisano gotowy
 kryształ **Black Quartz (`actuallyadditions:black_quartz`)** oraz
-**Gravel (`minecraft:gravel`)**. Plik wgrano na
+**Gravel (`minecraft:gravel`)**, **Clay (`minecraft:clay`)** oraz
+**Gilded Blackstone (`minecraft:gilded_blackstone`)**. Plik wgrano na
 oba serwery i dodano do paczki dla Prisma. Zgodnie z poleceniem gracza
 **nie wykonano teraz `/reload` QuestionMarka**. Po późniejszym przeładowaniu
-tag będzie zawierał 583 typy przedmiotów; ostatni odczyt na działającym
+tag będzie zawierał 585 typów przedmiotów; ostatni odczyt na działającym
 serwerze obejmował 581. [Status aktywacji](occultism-routing-pending-activation.json).
 
 Profil: diamentowy kilof **Fortune VIII, bez Silk Touch**, duchy **T3**.
@@ -521,7 +522,7 @@ W polu **Item/Tag** używaj pełnej nazwy wraz z `#`.
 | `#kubejs:occultism/smelter_inputs` | Pyły, niektóre Raw i dwie całe rudy nadające się już do Smeltera. |
 | `#kubejs:occultism/crystallizer_inputs` | Pyły i pokruszone klejnoty nadające się już do Crystallizera. |
 | `#kubejs:occultism/storage_outputs` | Gotowe wyniki Crusherów oraz półprodukty do zachowania na inną obróbkę. |
-| **`#kubejs:occultism/direct_storage`** | **Nowy, szósty filtr:** gotowe zasoby przed Crusherem, np. lapis, węgiel, Redstone, Inferium Essence, Prosperity Shard, obsydian, Otherstone, Otherrock, Gravel i gotowy kryształ Black Quartz. |
+| **`#kubejs:occultism/direct_storage`** | **Nowy, szósty filtr:** gotowe zasoby przed Crusherem, np. lapis, węgiel, Redstone, Inferium Essence, Prosperity Shard, obsydian, Otherstone, Otherrock, Gravel, Clay, Gilded Blackstone i gotowy kryształ Black Quartz. |
 
 Tagi odpowiadają różnym etapom. `direct_storage` może pokrywać się z
 `fortune_bypass` i `storage_outputs`: gotowy materiał przechodzi przez
@@ -536,10 +537,11 @@ Gotowy kryształ Black Quartz również trafia tą drogą do magazynu po aktywac
 oczekującej poprawki. **Black Quartz Ore pozostaje w linii Crusher → pył →
 Crystallizer**; zmiana nie obejmuje rudy ani pyłu.
 
-Gravel z pierwszej beczki Mineshaftu nadal trafia do magazynu gałęzią
-pozostałych przedmiotów. Jawny wpis w `direct_storage` kieruje go także do
-magazynu, gdy znajdzie się w beczce przed Crusherami, i blokuje jego wejście
-do Crusherów po aktywacji oczekującej poprawki.
+Gravel, Clay i Gilded Blackstone z pierwszej beczki Mineshaftu nadal trafiają
+do magazynu gałęzią pozostałych przedmiotów. Jawne wpisy w `direct_storage`
+kierują je także do magazynu, gdy znajdą się w beczce przed Crusherami,
+i blokują ich wejście do Crusherów po aktywacji oczekującej poprawki.
+Clay oznacza tutaj cały blok gliny, a nie Clay Ball.
 
 ### Podłączenie do Twoich beczek
 
@@ -642,7 +644,7 @@ Wdrożenie potwierdzono sumą SHA-256 identycznego skryptu na obu serwerach.
 Poprzednie pliki i manifest zapisano w historii `.atm10a-pair`.
 Po `/reload` QuestionMark zakończył wczytywanie komunikatem
 `Reloaded with no KubeJS errors!`. [Pełny wynik ostatniej kontroli na serwerze](occultism-routing-live-validation.json)
-dotyczy wersji z Otherstone/Otherrock, przed oczekującym dopisaniem kryształu Black Quartz i Gravel.
+dotyczy wersji z Otherstone/Otherrock, przed oczekującym dopisaniem Black Quartz, Gravel, Clay i Gilded Blackstone.
 
 | Tag | Typy przedmiotów po ostatnim przeładowaniu QuestionMarka |
 | --- | ---: |

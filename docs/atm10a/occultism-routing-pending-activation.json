@@ -2,17 +2,19 @@
   "status": "PENDING_ACTIVATION",
   "added_items": [
     "actuallyadditions:black_quartz",
-    "minecraft:gravel"
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:gilded_blackstone"
   ],
   "target_tag": "kubejs:occultism/direct_storage",
-  "script_sha256": "38e64b13823deac536535ca89e05a6ece7ffa14d29b93e34648784a9b09f2c80",
+  "script_sha256": "b8ffbde85e91b3b1c88e59a97bf3313d1e419d545b969235cda983d24686537d",
   "server_reload_executed": false,
   "user_requested_delay": true,
   "QuestionMark": {
     "file_installed": true,
     "activation": "Waiting for separate user instruction to reload",
     "last_verified_member_count": 581,
-    "expected_member_count_after_activation": 583
+    "expected_member_count_after_activation": 585
   },
   "Roshar": {
     "file_installed": true,
